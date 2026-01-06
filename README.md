@@ -19,11 +19,10 @@ Data cleaning is the process of turning raw, messy data into a consistent, accur
 - **Duplicates**
 - **Wrong data types** (numbers stored as text)
 - **Inconsistent labels** 
-- **Messy money/units** 
+- **Messy currency/units** 
 - **Date parsing issues**
 - **Outliers / impossible values** (negative ages, invalid coordinates)
 - **Dirty column names** 
 
-## Project Structure (Suggested)
 
 
