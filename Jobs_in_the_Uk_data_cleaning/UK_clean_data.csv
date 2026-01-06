@@ -1,0 +1,751 @@
+Company,Company_score,Job_title,Duration,Salary,Skills,Salary_minimum,Salary_maximum,City,Country,Remote_Status
+Razorpoint,3.4,Junior Data Scientist,3,35000  ,"Data mining, Big data, R, Data analysis skills, Java",35000.0,,Manchester, England,On-site
+Tower Hamlets,3.7,Assistant Data Scientist (Graduate) | R-2375,5,64480.0,"R, SQL, JavaScript, Python",64480.0,,London, England,On-site
+Tw,4.0,Data Scientist,30,50000 - 65000  ,"SQL, Maths, Data science, Python",50000.0,65000.0,Nottingham, England,On-site
+Natwest Group,4.6,Data Scientist,2,41000 - 54000  ,"Software deployment, Data analysis skills, Statistical analysis, Maths, Machine learning",41000.0,54000.0,Edinburgh, Scotland,On-site
+Iwoca,3.9,Data Scientist - Ops,7,60000 - 90000  ,"MATLAB, R, Maths, C, Machine learning",60000.0,90000.0,London, England,On-site
+Spotify,3.8,"Data Scientist, Programming & Editorial",30,124000  ,"Data analysis skills, Tableau, SQL, Data science, Python",124000.0,,London, England,On-site
+Lseg (London Stock Exchange Group),4.1,Data Scientist,20,80000  ,"Jira, MATLAB, Power BI, Operating systems, R",80000.0,,London, England,On-site
+Cred,4.1,Data Scientist,26,35000 - 37000  ,"Power BI, Data mining, R, Data analysis skills, Tableau",35000.0,37000.0,,,Remote
+Mln Security,3.2,Junior Data Scientist,30,49000 - 70000  ,"TensorFlow, SAS, Big data, Java, AWS",49000.0,70000.0,Barking," East of England, England",On-site
+Playstation Global,4.0,Data Scientist,11,34000  ,"Tableau, SQL, Data management, Data science, Communication skills",34000.0,,London, England,On-site
+Sava,4.1,Data Scientist I/II,5,41000 - 54000  ,"Power BI, Signal processing, Git, SQL, Statistical analysis",41000.0,54000.0,London, England,On-site
+Volcore,3.9,Graduate Software Engineer / Data Scientist: Forecasting for Electricity Trading,3,48000  ,"Cloud infrastructure, Rust, Go, SQL, C++",48000.0,,Manchester, England,On-site
+Natwest,3.9,Data Scientist,3,87000 - 101000  ,"Software deployment, Data analysis skills, Statistical analysis, Maths, Machine learning",87000.0,101000.0,Edinburgh, Scotland,On-site
+University Of Oxford,3.7,Data Scientist - IDDO,24,56000 - 65000  ,"Presentation skills, Machine learning, Communication skills",56000.0,65000.0,Oxford, England,On-site
+Similarweb,3.3,Data Scientist,6,43000 - 53000  ,"Tableau, SQL, Machine learning, IT, Data science",43000.0,53000.0,London, England,On-site
+Spotify,3.7,"Data Scientist, Payments Fraud",21,51000 - 73000  ,"Data mining, SAS, Big data, R, Google Cloud Platform",51000.0,73000.0,London, England,On-site
+Future Workforce,3.6,Data Scientist,24,45000 - 96000  ,"Spark, Machine learning, Hadoop",45000.0,96000.0,Macclesfield, England,On-site
+Tesco,4.0,Data Scientist - Forecasting,18,55000 - 71000  ,"Data mining, Java, Maths, Machine learning, JavaScript",55000.0,71000.0,Welwyn Garden City, England,On-site
+C3 Ai,3.4,Data Scientist / Senior Data Scientist,16,40000  ,"SQL, Statistical analysis, Machine learning, Agile",40000.0,,London, England,On-site
+Sky,2.8,Network Data Scientist,6,50000 - 55000  ,"Power BI, R, Data analysis skills, Tableau, SQL",50000.0,55000.0,London, England,On-site
+Qa Apprenticeships,3.3,Data Scientist Apprentice,6,32000  ,"Data mining, R, SQL, Quantitative analysis, Python",32000.0,,London, England,On-site
+Meta,4.3,"Data Scientist, Product Analytics",30,40000 - 49000  ,"SQL, Machine learning, Communication skills, Python",40000.0,49000.0,,,Remote
+Deliveroo,3.5,Data Scientist,13,48000  ,"TensorFlow, Power BI, Big data, R, Tableau",48000.0,,London, England,On-site
+Hss Hire Group,4.2,Data Scientist (retail/ecom),30,56000  ,"Power BI, R, Analysis skills, Machine learning, Data science",56000.0,,,,Remote
+Icas,3.0,Data Scientist,5,28000 - 61000  ,"Power BI, Spark, English, Apache Hive, Data science",28000.0,61000.0,Edinburgh, Scotland,On-site
+Ion,3.4,Internship - Data Science,30,31000 - 41000  ,"Data mining, Deep learning",31000.0,41000.0,London, England,On-site
+British Trust For Ornithology,3.5,Data Scientist,5,66000 - 87000  ,"MATLAB, Internet of things, R, Git, English",66000.0,87000.0,Thetford, England,On-site
+Edwards Ltd,3.8,Data Scientist,28,44000 - 50000  ,"Statistical software, R, Data analysis skills, SQL, Analysis skills",44000.0,50000.0,Burgess Hill, England,On-site
+Yorkshire Building Society,3.7,Data Scientist,7,44000 - 58000  ,"Machine learning, Natural language processing, IT, Data science, Data visualisation",44000.0,58000.0,Leeds, England,On-site
+Hmgcc,5.0,Data Scientist,14,55000 - 69000  ,"SQL, Machine learning, Python",55000.0,69000.0,Milton Keynes, England,On-site
+Admiral,3.8,Data Scientist,17,50000 - 66000  ,"Docker, Machine learning, Software development, Linux, Communication skills",50000.0,66000.0,Cardiff, Wales,On-site
+Intellium Ai,4.2,Data Scientist - Intern,30,41000 - 53000  ,Data science,41000.0,53000.0,Bristol, England,On-site
+Diaceutics,3.8,Data Scientist,4,32000 - 45000  ,"Data structures, Git, Project management, Machine learning, Deep learning",32000.0,45000.0,Belfast, Northern Ireland,On-site
+Oracle,4.1,Senior Data Scientist,30,118000 - 128000  ,"Data mining, R, Machine learning, GitHub, Agile",118000.0,128000.0,Reading, England,On-site
+Nhs Midlands And Lancashire Commissioning Support Unit,4.3,Data Scientist,20,56000 - 65000  ,"Statistical software, Power BI, R, Tableau, SQL",56000.0,65000.0,Birmingham, England,On-site
+Hadrian,3.7,Commercial Data Analyst - Internship,2,44000 - 67000  ,"Relational databases, R, SQL, Statistical analysis, C",44000.0,67000.0,London, England,On-site
+Peak Ai,4.0,Data Scientist,6,24000 - 43000  ,"Go, Java, Machine learning, Python, Hadoop",24000.0,43000.0,Manchester, England,On-site
+Mastercard,3.9,Senior Data Scientist - Financial Crime,30,31000 - 37000  ,"SQL, Data science, Communication skills, Python",31000.0,37000.0,London, England,On-site
+Monzo,3.3,"Senior Data Scientist, Payments",13,31000 - 36000  ,"SQL, Machine learning, Data science, Python",31000.0,36000.0,London, England,On-site
+Pgsm Consulting,4.1,Data Scientist,30,40000 - 60000  ,"Microsoft Powerpoint, Power BI, Microsoft Excel, Tableau, SQL",40000.0,60000.0,Reading, England,On-site
+Easyjet,4.6,Senior Data Scientist,4,33000  ,"Java, SQL, Analysis skills, Machine learning, Python",33000.0,,Luton," East of England, England",On-site
+Medialab Group,1.7,Data Scientist,26,31000 - 48000  ,"Power BI, Tableau, SQL, Hootsuite, Contracts",31000.0,48000.0,London, England,On-site
+Castleton Commodities International,4.2,Data Science Machine Learning Internship (Summer 2025),27,47000 - 70000  ,"Business intelligence, Tableau, SQL, Machine learning, IT",47000.0,70000.0,London, England,On-site
+Windranger Labs,4.8,Data Analyst,10,60000 - 80000  ,"R, Git, SQL, Machine learning, Python",60000.0,80000.0,,,Remote
+Spotify,4.0,"Senior Data Scientist, Learning",4,90000 - 130000  ,"Power BI, Oracle, R, Microsoft SQL Server, Tableau",90000.0,130000.0,London, England,On-site
+Usertesting,3.8,Data Scientist,30,31000  ,"Power BI, Azure, Selenium, Git, Google Cloud Platform",31000.0,,Edinburgh, Scotland,On-site
+Cromwell Group,4.2,Data Scientist,30,43000 - 46000  ,"TensorFlow, Power BI, Azure, Kubernetes, Tableau",43000.0,46000.0,Leicester, England,On-site
+Climate X,4.0,Data Scientist,27,47000 - 66000  ,"Salesforce Marketing Cloud, Tableau, SQL, Analysis skills, Martech",47000.0,66000.0,London, England,On-site
+Animoca Brands Limited,3.6,Tokenomics Data Analyst/Scientist,30,35000 - 60000  ,"Machine learning, Data science",35000.0,60000.0,,,Remote
+Alphaanalytics Limited,4.3,Data Scientist/Engineer,26,50000 - 80000  ,"SQL, APIs, Regression analysis, Python",50000.0,80000.0,Chelmsford, England,On-site
+American Express Global Business Travel,2.8,Senior Data Scientist,30,50000 - 62000  ,"Power BI, Business analysis, Data analysis skills, Tableau, SQL",50000.0,62000.0,,,Remote
+Jnction,4.2,Data Scientist / AI Consultant,26,29000 - 51000  ,"Statistics, Big data, Spark, R, NoSQL",29000.0,51000.0,Farringdon, England,On-site
+Moneyhub,4.2,Data Scientist,5,29000 - 33000  ,"Microsoft Powerpoint, Power BI, Microsoft Excel, Tableau, SQL",29000.0,33000.0,,,Remote
+Razorpoint,4.4,Junior Data Analyst,20,102000  ,"TensorFlow, Azure, R, Google Cloud Platform, Tableau",102000.0,,London, England,On-site
+Cox Automotive,5.0,Data Scientist,30,44000 - 61000  ,"R, Data analysis skills, SQL, Regression analysis, Python",44000.0,61000.0,Manchester, England,On-site
+Medialab,3.9,Data Scientist,27,40000 - 95000  ,"SAS, Analysis skills, Presentation skills, Machine learning, Data science",40000.0,95000.0,London, England,On-site
+Harris Computer,4.1,Data Scientist,30,32000 - 39000  ,"Data modelling, Data mining, R, SQL, Machine learning",32000.0,39000.0,Gateshead, England,On-site
+Meta,3.8,Marketing Data Scientist,19,58000 - 91000  ,"French, Spark, Swedish, REST, APIs",58000.0,91000.0,London, England,On-site
+Nationwide,4.2,"Associate Data Scientist, Advanced Analytics",19,41000 - 54000  ,"TensorFlow, Microsoft Excel, Data mining, Kanban, SQL",41000.0,54000.0,Swindon," Wiltshire, South West England, England",On-site
+Defence Equipment & Support,4.4,Data Scientist,24,25000 - 30000  ,"Machine learning, Natural language processing, AI, Python",25000.0,30000.0,Bristol, England,On-site
+Falconsmartit,4.0,Data Scientist,30,60000 - 76000  ,"Azure, Google Cloud Platform, AWS, Machine learning, Data management",60000.0,76000.0,London, England,On-site
+Manypets,3.5,Lead Data Scientist,14,32000  ,"TensorFlow, Azure, R, Google Cloud Platform, Statistical analysis",32000.0,,London, England,On-site
+Robin Ai,4.3,Junior Applied Scientist,18,34000 - 65000  ,"TensorFlow, Application development, Machine learning, APIs, Python",34000.0,65000.0,London, England,On-site
+Capgemini Invent,4.3,Consultant - Data & AI Strategy - Data Strategy,24,55000 - 80000  ,"TensorFlow, Power BI, Azure, Big data, Spark",55000.0,80000.0,London, England,On-site
+Informed Solutions,4.5,Data Scientist,30,25000 - 30000  ,"Power BI, Data analysis skills, Apache Hive, Tableau, Analysis skills",25000.0,30000.0,Manchester, England,On-site
+Finz Limited,4.3,AI Intern,18,60000 - 80000  ,"TensorFlow, Azure, Software deployment, English, Google Cloud Platform",60000.0,80000.0,London, England,On-site
+Talenting,4.2,Contract Data Scientist,30,46000 - 66000  ,"R, Data analysis skills, Git, SQL, Statistical analysis",46000.0,66000.0,Oxford, England,On-site
+Creditsafe,3.2,Data Analyst,4,67000  ,"Spark, R, Data analysis skills, NoSQL, Git",67000.0,,Cardiff, Wales,On-site
+Skm Group,4.1,Senior Data Scientist,24,68000 - 73000  ,"Sage, R, SQL, Analysis skills, Project management",68000.0,73000.0,,,Remote
+The Voleon Group,5.0,Data Scientist (London),30,34000 - 45000  ,"Go, Spark, Data analysis skills, SQL, Analysis skills",34000.0,45000.0,London, England,On-site
+Collab. Recruitment Ltd,3.2,Data Scientist,30,60000 - 80000  ,"Statistical software, Big data, Data analysis skills, Statistical analysis, Machine learning",60000.0,80000.0,London, England,On-site
+Government Office For Science,4.2,Data Scientist,24,54000  ,"Azure, Business intelligence, C#, Spark, Data analysis skills",54000.0,,London, England,On-site
+Whatnot,3.0,"Data Scientist, Go-To-Market (UK)",30,55000  ,"Big data, SQL, Product management, Communication skills, Python",55000.0,,London, England,On-site
+Natwest Group,4.1,Senior Data Scientist,30,47000 - 69000  ,"Data mining, Deep learning",47000.0,69000.0,Edinburgh, Scotland,On-site
+Information Tech Consultants,3.4,Junior Big Data Engineer,5,39000 - 42000  ,"Power BI, R, SQL, Agile, IT",39000.0,42000.0,London, England,On-site
+Octopus Energy Group,3.2,Data Scientist - Kraken Field Platform,19,40000 - 50000  ,"Azure, R, Data analysis skills, Google Cloud Platform, SQL",40000.0,50000.0,London, England,On-site
+British Trust For Ornithology (Bto),4.4,Data Scientist,5,35000 - 63000  ,"MATLAB, Signal processing, FPGA, Software deployment, C++",35000.0,63000.0,Thetford, England,On-site
+Apollo,3.9,Data Science Apprentice,13,40000  ,"TensorFlow, Power BI, SQL, Presentation skills, Machine learning",40000.0,,London, England,On-site
+Netstratum,4.0,Data Engineer,5,56000  ,"Azure, AWS, Analysis skills, Machine learning, Deep learning",56000.0,,Middlesbrough, England,On-site
+Faculty,3.5,Data Scientist - Radar Systems,30,73000 - 95000  ,"Spark, SQL, Machine learning, Deep learning, Predictive analytics",73000.0,95000.0,London, England,On-site
+Jd Sports,3.2,Data Scientist,3,47000 - 69000  ,"Software deployment, Data science, Clustering, Communication skills, Python",47000.0,69000.0,Bury," North West England, England",On-site
+Thomson Reuters,3.9,"Data Scientist, Reuters",2,58000 - 76000  ,"Elasticsearch, Relational databases, Spark, R, NoSQL",58000.0,76000.0,London, England,On-site
+Aimpoint Digital,3.5,"Senior Decision Scientist, UK 2024",3,46000 - 74000  ,"Git, Data science",46000.0,74000.0,London, England,On-site
+Gousto,3.7,Data Scientist - Optimisation,30,54000 - 84000  ,"Analysis skills, Machine learning, Financial services, Data science, AI",54000.0,84000.0,London, England,On-site
+Corsearch,4.3,Data Scientist,13,84000  ,"Natural language processing, Cloud computing",84000.0,,London, England,On-site
+Cievert,3.8,Data Scientist,30,40000 - 60000  ,"Power BI, R, Git, SQL, Analysis skills",40000.0,60000.0,Gateshead, England,On-site
+Capita,3.1,Pensions Data Scientist,30,24000 - 25000  ,"Power BI, Azure, SQL, Machine learning, Data management",24000.0,25000.0,,,Remote
+Propel Together,3.5,Data Scientist – NLP,30,38000 - 87000  ,"Jira, Azure, Git, Tableau, SQL",38000.0,87000.0,Glasgow, Scotland,On-site
+City & Guilds Group,4.5,R Shiny Application Developer (Data Scientist),3,55000  ,"TensorFlow, C++, Machine learning, Deep learning, Mentoring",55000.0,,Wakefield, England,On-site
+Halfords,3.5,Data Scientist,30,43000  ,"Data analysis skills, Presentation skills, Data science, Python",43000.0,,Redditch, England,On-site
+Viooh,4.0,Data Scientist (DSM),30,68000 - 76000  ,"Jira, TensorFlow, Software deployment, Google Cloud Platform, Tableau",68000.0,76000.0,London, England,On-site
+University Of Hertfordshire,3.5,Natural Language Processing (NLP) Data Scientist (KTP Associate),14,39000 - 60000  ,"TensorFlow, Git, AWS, Machine learning, Deep learning",39000.0,60000.0,Hatfield," East of England, England",On-site
+Evonetix Ltd,3.6,Software Engineer – Data Scientist / Bioinformatics,21,34000 - 47000  ,"TensorFlow, R, Machine learning, Natural language processing, Conversion optimisation",34000.0,47000.0,Cambridge," East of England, England",On-site
+Mpb,3.6,Data Scientist,30,90000 - 127000  ,"Machine learning, Natural language processing, IT, Data science, Data visualisation",90000.0,127000.0,Brighton, England,On-site
+Machine Medicine Technologies,3.9,Data Scientist,30,57000 - 75000  ,"Jira, Bamboo, Kubernetes, Docker, Machine learning",57000.0,75000.0,London, England,On-site
+Phastar,3.1,Senior Data Scientist,18,28000 - 47000  ,"TensorFlow, Tableau, SQL, Machine learning, Deep learning",28000.0,47000.0,,,Remote
+Hmgcc (His Majesty’S Government Communications Centre),3.3,Data Scientist,14,71000 - 95000  ,"SQL, Product management, B2B, AI, Communication skills",71000.0,95000.0,Hanslope, England,On-site
+Logicmonitor,3.5,Data Scientist,25,33000 - 42000  ,"Google Cloud Platform, C++, C, Machine learning, Deep learning",33000.0,42000.0,London, England,On-site
+Jaja Finance Ltd,3.8,Senior Data Scientist,30,67000  ,"Data mining, Spark, Machine learning, Scala, Natural language processing",67000.0,,London, England,On-site
+Octopus Energy Group,3.7,Product Data Scientist,25,45000 - 78000  ,"TensorFlow, Azure, NoSQL, Test-driven development, Google Cloud Platform",45000.0,78000.0,London, England,On-site
+Oxa,4.2,Machine Learning Data Scientist,30,41000 - 53000  ,"Machine learning, Python",41000.0,53000.0,Oxford, England,On-site
+Valmind,4.0,Data Scientist AI/ML,30,40000 - 80000  ,"Microsoft Windows Server, Rust, Relational databases, Microsoft Office, SQL",40000.0,80000.0,Cambridge," East of England, England",On-site
+Financial Ombudsman Service,3.4,Data Scientist,19,49000 - 67000  ,"TensorFlow, Data modelling, Azure, Big data, Spark",49000.0,67000.0,London, England,On-site
+Connex One,4.1,Data Scientist (ASR),30,55000 - 79000  ,"Cloud infrastructure, Kubernetes, Relational databases, Git, Database design",55000.0,79000.0,Manchester, England,On-site
+Seopa,4.2,Associate Data Scientist,30,36000 - 64000  ,"Docker, Machine learning, Software development, Linux, AI",36000.0,64000.0,Belfast, Northern Ireland,On-site
+Samsung Electronics,3.5,Data Scientist - 6 Month Contract,30,45000 - 54000  ,"Jira, TensorFlow, R, SQL, Analysis skills",45000.0,54000.0,,United Kingdom,On-site
+Habitat Energy,3.9,Data Engineer/Machine Learning Ops,11,33000 - 35000  ,"Oracle, Management, R, Microsoft SQL Server, Stata",33000.0,35000.0,Oxford, England,On-site
+Intellium Ai,2.7,Data Scientist,30,65000 - 83000  ,"Node.js, Data structures, SQL, Statistical analysis, Machine learning",65000.0,83000.0,Bristol, England,On-site
+B&Q,3.6,Data Scientist,30,46000 - 66000  ,"Data analysis skills, AWS, UI, GitLab",46000.0,66000.0,Eastleigh, England,On-site
+Medicines And Healthcare Products Regulatory Agency,2.8,CPRD FTC Data Scientist (OR),7,36000 - 60000  ,"Machine learning, PostgreSQL, Communication skills, Python",36000.0,60000.0,London, England,On-site
+Lloyds Banking Group,4.2,Data Scientist,16,45000 - 95000  ,"SQL, Product development, Communication skills, Python",45000.0,95000.0,Bristol, England,On-site
+Bicycle Therapeutics,5.0,Senior Translational Data Scientist,30,60000 - 80000  ,"Azure, SQL, Machine learning, Cloud computing, Python",60000.0,80000.0,Cambridge," East of England, England",On-site
+E.Surv,4.1,Data Scientist,30,35000 - 43000  ,"Presentation skills, Organisational skills, APIs, Communication skills, Python",35000.0,43000.0,Kettering, England,On-site
+Bumble Inc.,2.9,"Senior Data Scientist, Product Analytics",30,30000 - 41000  ,"TensorFlow, Power BI, Azure, English, Tableau",30000.0,41000.0,London, England,On-site
+Specsavers,3.8,Senior Data Scientist,3,30000 - 40000  ,"Machine learning, PostgreSQL, Communication skills, Python",30000.0,40000.0,,United Kingdom,On-site
+Creative Artists Agency (Caa),4.3,Data Scientist,30,100000 - 300000  ,"Software deployment, AWS, Maths, Docker, Machine learning",100000.0,300000.0,London, England,On-site
+Sentium,4.2,Senior Data Scientist,30,71000 - 95000  ,"Alteryx, SQL, Machine learning, Cloud computing, Communication skills",71000.0,95000.0,,,Remote
+Walker Fraser Steele,4.5,Data Scientist,30,30000 - 44000  ,"TensorFlow, Machine learning",30000.0,44000.0,Kettering, England,On-site
+Vitol,3.1,Data Scientist,30,55000 - 72000  ,"Azure, Big data, Spark, NoSQL, Information security",55000.0,72000.0,London, England,On-site
+Rac,3.7,Operations Data Scientist,30,50000 - 78000  ,"TensorFlow, Image processing, Spark, Statistical analysis, Machine learning",50000.0,78000.0,Walsall, England,On-site
+Brit Group Services,3.5,Senior Data Scientist,14,41000 - 66000  ,"Power BI, Azure, Waterfall, Big data, Spark",41000.0,66000.0,London, England,On-site
+Dataspartan Consulting,3.7,Data Scientist,30,60000 - 80000  ,"Azure, Data analysis skills, NoSQL, Database design, OOP",60000.0,80000.0,London, England,On-site
+Lockheed Martin Corporation,4.2,Data Scientist,30,38000 - 41000  ,"Tableau, SQL, IT, Data science, Communication skills",38000.0,41000.0,Gloucester, England,On-site
+Peel Hunt,4.4,Senior Data Scientist,3,50000 - 61000  ,"SQL, Predictive analytics, Python",50000.0,61000.0,London, England,On-site
+Convatec,4.0,Data Scientist,30,37000 - 61000  ,"Tableau, SQL, AWS, Market research, Machine learning",37000.0,61000.0,London, England,On-site
+Spotify,3.4,"Senior Data Scientist, Parental leave cover (12 months)",11,75000 - 100000  ,"Azure, ATS, Git, Machine learning, Data science",75000.0,100000.0,London, England,On-site
+Recruitment Room,4.1,Data Scientist,30,25000 - 38000  ,"Hospitality, Power BI, Data analysis skills, Tableau, SQL",25000.0,38000.0,London, England,On-site
+Marketcast Uk Ltd,3.4,Data Scientist I,30,43000 - 68000  ,"SQL, AWS, Machine learning, IT, Data science",43000.0,68000.0,Reading, England,On-site
+Kantar,4.4,Data Scientist,30,39000 - 52000  ,"R, SQL, Product development, Machine learning, Google Search Console",39000.0,52000.0,London, England,On-site
+Bannatyne,3.9,Data Analyst,11,39000 - 61000  ,"Power BI, Azure, Big data, Spark, Tableau",39000.0,61000.0,Darlington," North East England, England",On-site
+Bloom & Wild,4.1,Data Scientist,30,51000 - 65000  ,"Machine learning, Natural language processing, Data science, Python",51000.0,65000.0,London, England,On-site
+Webtures,4.5,Senior Data Scientist,12,67000 - 79000  ,"R, Tableau, SQL, Product development, Data science",67000.0,79000.0,London, England,On-site
+Global 4 Communications Limited,3.8,Data Analyst,30,80000 - 83000  ,"R, SQL, Statistical analysis, Maths, Machine learning",80000.0,83000.0,Horsham, England,On-site
+Datasource,2.8,Data Scientist,30,55000 - 80000  ,"SAS, Spark, R, Java, SQL",55000.0,80000.0,Bristol, England,On-site
+Expedia Partner Solutions,3.8,"Data Scientist II, Product Analytics",30,51000 - 65000  ,"TensorFlow, Azure, Spark, Google Cloud Platform, SQL",51000.0,65000.0,London, England,On-site
+Google,3.5,"Senior Data Scientist, Generative AI, Google Cloud",3,52000 - 58000  ,"Machine learning, PostgreSQL, Communication skills, Python",52000.0,58000.0,London, England,On-site
+Cooper Parry,3.5,Head of Data & Analytics,4,92000 - 112000  ,"Power BI, R, Git, Tableau, Presentation skills",92000.0,112000.0,Derby, England,On-site
+Gamingtec,4.1,Senior Data Scientist,30,83000 - 88000  ,"Management, Machine learning, Software development, Data science, Python",83000.0,88000.0,,,Remote
+Lsl Property Services,3.7,Data Scientist,30,45000 - 93000  ,"Java, SQL, Maths, Machine learning, AI",45000.0,93000.0,Kettering, England,On-site
+Uk Health Security Agency,3.3,Data Scientist,12,45000 - 90000  ,"Software deployment, AWS, Maths, Docker, Machine learning",45000.0,90000.0,London, England,On-site
+Capgemini Engineering,3.5,Experienced Data Scientist/ Software Developer,9,30000 - 57000  ,"SAS, R, SQL, C++, JavaScript",30000.0,57000.0,Ashby de la Zouch, England,On-site
+Founding Teams,4.4,Lead AI / ML / Data Science Engineer - UK,10,40000 - 65000  ,"TensorFlow, Azure, C#, SQL, UX",40000.0,65000.0,,,Remote
+Vitol,4.0,Desk Data Scientist (Crude),30,69000 - 85000  ,"Statistical software, Big data, Data analysis skills, Statistical analysis, Machine learning",69000.0,85000.0,London, England,On-site
+Heor,4.1,Data Scientist,30,74000  ,"Data modelling, SAS, Analysis skills, Maths, Machine learning",74000.0,,Cardiff, Wales,On-site
+Lane Clark & Peacock,3.3,Energy Data Scientist,30,67000 - 93000  ,"Power BI, Data modelling, Data mining, Microsoft SQL Server, SQL",67000.0,93000.0,London, England,On-site
+Natwest,4.1,Senior Data Scientist,30,55000 - 65000  ,"OOP, C++, C, Usability, REST",55000.0,65000.0,London, England,On-site
+Direct Line Group,3.8,Counter Fraud Data Scientist,30,55000 - 65000  ,Software development,55000.0,65000.0,Leeds, England,On-site
+Intec Select,4.0,SENIOR Data Scientist,30,55000 - 69000  ,"Data modelling, SAS, Big data, R, NoSQL",55000.0,69000.0,London, England,On-site
+Diamond Light Source,3.8,Data Analyst Scientist - Diamond Light Source and Fragment-Screen,8,55000  ,"Azure, R, Data analysis skills, Git, Google Cloud Platform",55000.0,,Didcot, England,On-site
+Geomiq,4.0,Senior Data Scientist,30,55000 - 71000  ,"TensorFlow, Azure, Kubernetes, Google Cloud Platform, AWS",55000.0,71000.0,London, England,On-site
+Bae Systems,2.6,Data Scientist - Gloucester - National Security,2,83000 - 88000  ,"MATLAB, Data mining, SAS, R, Apache Hive",83000.0,88000.0,Gloucester, England,On-site
+Futurice Gmbh,3.8,Data & AI Specialist,13,55000 - 80000  ,"Power BI, Microsoft Excel, Data analysis skills, Analysis skills, Project management",55000.0,80000.0,London, England,On-site
+Innovative Technology Ltd,4.2,Data Scientist,30,34000 - 83000  ,"Machine learning, REST, Natural language processing, APIs, Communication skills",34000.0,83000.0,Oldham, England,On-site
+Managementsolutions,4.2,DATA SCIENCE CONSULTANT LONDON,30,65000 - 77000  ,"TensorFlow, Azure, Git, SQL, Analysis skills",65000.0,77000.0,London, England,On-site
+Oneadvanced,3.7,Data Scientist,30,37000 - 61000  ,"Data analysis skills, Git, SQL, Database design, AWS",37000.0,61000.0,Birmingham, England,On-site
+Global Dimensions,4.1,Data Scientist,30,28000 - 49000  ,"Spark, English, SQL, Machine learning, Software development",28000.0,49000.0,Molesworth, England,On-site
+Chubb,4.2,"Data Scientist, Consumer Lines- Insurance",30,45000 - 65000  ,"Power BI, R, Data analysis skills, Tableau, SQL",45000.0,65000.0,London, England,On-site
+Insilico Medicine,4.5,Senior Data Scientist (UAE),30,48000 - 52000  ,"English, SQL, Machine learning, Python",48000.0,52000.0,,,Remote
+Booking.Com,3.8,Machine Learning Scientist II,13,60000 - 95000  ,"Underwriting, R, Microsoft Office, OOP, Docker",60000.0,95000.0,Manchester, England,On-site
+Tw,3.3,Lead Data Analyst,30,74000 - 120000  ,"Azure, Management, R, Microsoft SQL Server, NoSQL",74000.0,120000.0,Birmingham, England,On-site
+Datacamp,3.9,Data Science Content Developer,30,43000 - 55000  ,"Data modelling, SQL, OOP, Product management, Data warehouse",43000.0,55000.0,London, England,On-site
+Chubb,3.8,Data Scientist,30,24000 - 45000  ,"Cloud computing, Python",24000.0,45000.0,London, England,On-site
+Public Health Wales,2.9,Principal Public Health Data Scientist,17,130000 - 144000  ,"TensorFlow, Software deployment, OOP, Maths, Machine learning",130000.0,144000.0,Cardiff, Wales,On-site
+Meta,3.2,"Data Engineer, Analytics",30,51000 - 67000  ,"Power BI, Microsoft Excel, English, Bloomberg, Tableau",51000.0,67000.0,London, England,On-site
+Pythia Sports,3.4,Data Scientist - Cricket,30,40000  ,"Machine learning, AI",40000.0,,London, England,On-site
+C3 Ai,4.1,Data Scientist/Senior Data Scientist - Generative AI,3,69000 - 78000  ,"SAS, Software deployment, Spark, R, SQL",69000.0,78000.0,London, England,On-site
+Bloomberg,3.8,BloombergNEF Quant Modeling Data Scientist,6,94000 - 115000  ,"Data mining, Business intelligence, MongoDB, Tableau, AWS",94000.0,115000.0,London, England,On-site
+Pgsm Consulting,3.2,AI Scientist - Machine Learning,30,92000 - 112000  ,"Azure, Spark, Google Cloud Platform, Statistical analysis, AWS",92000.0,112000.0,Reading, England,On-site
+Aviva,3.5,Lead Data Scientist,30,24960.0,"Cloud infrastructure, Machine learning, Deep learning, Agile, Data science",24960.0,,Norwich, England,On-site
+Sensor Tower,3.7,Senior Data Scientist - Ad Intelligence,30,45000 - 78000  ,"Statistics, Tableau, Scripting, Python",45000.0,78000.0,London, England,On-site
+Vivid Housing,4.0,Senior Data Scientist,9,30000 - 35000  ,"TensorFlow, Cloud infrastructure, Google Cloud Platform, AWS, Analysis skills",30000.0,35000.0,Basingstoke, England,On-site
+Coventry Building Society,2.8,Principal Data Scientist,30,34000  ,"Azure, Business intelligence, Big data, Spark, Google Cloud Platform",34000.0,,Coventry, England,On-site
+Sotheby'S,4.2,Senior Data Scientist,30,61000 - 73000  ,"Machine learning, Deep learning, AI, Leadership",61000.0,73000.0,London, England,On-site
+Choreograph,4.0,Data Scientist,30,67000 - 79000  ,"Big data, Google Cloud Platform, SQL, Linux, Data science",67000.0,79000.0,London, England,On-site
+Mastercard,3.4,"Director, Applied Data Science",30,67000  ,"MATLAB, R, Cloud computing, Data science, Python",67000.0,,London, England,On-site
+Yorkshire Building Society,4.3,"Data Intelligence Partner - AI, ML and Analytics",24,26000 - 34000  ,"LabView, MATLAB, React, Visual Studio, Git",26000.0,34000.0,Leeds, England,On-site
+Sky,4.2,Senior Data Scientist,26,66000 - 119000  ,"Microsoft SQL Server, Bloomberg, SQL, Maths, PostgreSQL",66000.0,119000.0,London, England,On-site
+Pythia Sports,3.7,Data Scientist - Bayesian,30,65000 - 87000  ,"TensorFlow, Statistics, Spark, Machine learning, Scala",65000.0,87000.0,London, England,On-site
+Faculty,4.5,Data Scientist - Sonar Systems,30,101000 - 120000  ,"Power BI, Azure, Business intelligence, Big data, Data analysis skills",101000.0,120000.0,London, England,On-site
+Hudson River Trading,3.0,Data Production Engineer,30,55000 - 67000  ,"Data modelling, SAS, Big data, R, NoSQL",55000.0,67000.0,London, England,On-site
+Expedia Group,3.4,Machine Learning Scientist III (Meta bidding),2,57000 - 70000  ,"TensorFlow, MATLAB, Machine learning, Data science, Python",57000.0,70000.0,London, England,On-site
+Inpost Uk,3.8,Big Data Analyst,9,51000 - 90000  ,"Machine learning, Data science, Python",51000.0,90000.0,London, England,On-site
+Bae Systems,4.2,Data Scientist – Gloucester – National Security,30,70000 - 100000  ,"Power BI, Azure, Data mining, Management, Spark",70000.0,100000.0,Gloucester, England,On-site
+Cgi,3.4,Data Scientist (DV Security Clearance),11,57000 - 82000  ,"Data modelling, Azure, Maths, Presentation skills, Data science",57000.0,82000.0,Gloucester, England,On-site
+Datasource,4.1,Data Science Consultant,30,44000 - 65000  ,"Kubernetes, Relational databases, SQL, AWS, Maths",44000.0,65000.0,Manchester, England,On-site
+Causeway Technologies,3.9,Lead Data and AI Scientist,30,46000 - 66000  ,"SQL, Data science, Communication skills, Python",46000.0,66000.0,Middlesbrough, England,On-site
+The Rank Group,3.9,Senior Data Scientist,30,87000 - 102000  ,"Microsoft Excel, R, Communication skills, Python",87000.0,102000.0,London, England,On-site
+Propel Together,3.8,Senior Data Scientist – NLP & MLOps,30,35000 - 46000  ,"French, Go, NoSQL, MongoDB, SQL",35000.0,46000.0,London, England,On-site
+Monzo,4.1,"Senior Data Scientist, CRM",30,35000 - 61000  ,"SQL, Driving, Python",35000.0,61000.0,London, England,On-site
+Fm Conway,3.8,Health and Safety Data Analyst,30,64000 - 85000  ,"TensorFlow, Spark, SQL, Maths, Machine learning",64000.0,85000.0,Sevenoaks, England,On-site
+Sidetrade,4.5,Data Scientist,30,69000 - 97000  ,"TensorFlow, Azure, Internet of things, Git, English",69000.0,97000.0,Birmingham, England,On-site
+Coinbase,3.6,Data Scientist,30,55000 - 65000  ,"Statistical analysis, Machine learning, JavaScript, Natural language processing, Data visualisation",55000.0,65000.0,London, England,On-site
+Hiscox,3.1,Claims Data Scientist,30,35000 - 70000  ,"Azure, Data mining, Data analysis skills, OOP, AWS",35000.0,70000.0,London, England,On-site
+Blockdox,4.0,Machine Learning Engineer,8,110000 - 140000  ,"Java, C, Scala, Python",110000.0,140000.0,,,Remote
+Complexio,4.0,Senior Data Scientist,30,55000 - 66000  ,"Data modelling, Business intelligence, C#, SQL, C++",55000.0,66000.0,,,Remote
+Citeline,3.7,Data Scientist - Healthcare & Life Sciences,30,46000 - 58000  ,"Haskell, Kubernetes, Git, English, Java",46000.0,58000.0,London, England,On-site
+Databricks,4.1,Partner Solutions Architect (Data and AI),30,30000 - 44000  ,"Statistics, Microsoft Excel, Big data, Spark, R",30000.0,44000.0,London, England,On-site
+Meta,4.3,"Data Engineer, Product Analytics",30,61000 - 73000  ,"Data science, Teaching",61000.0,73000.0,London, England,On-site
+Chatterbox Labs,4.2,Software Tester (AI Risk). Hours Negotiable,4,27000 - 32000  ,"English, Biochemistry, Deep learning, Communication skills, Python",27000.0,32000.0,Kingston upon Thames, England,On-site
+Dataspartan Consulting,4.0,SENIOR Data Scientist,30,42000 - 58000  ,"French, Ukrainian, Data analysis skills, English, Fortran",42000.0,58000.0,London, England,On-site
+University Of Sheffield,3.5,Project Engineer - Data Science,17,47000 - 71000  ,"Machine learning, Mentoring, Natural language processing, IT, Data science",47000.0,71000.0,Sheffield, England,On-site
+Loughborough University,3.8,Research Associate in Spatial Data Science,7,48000 - 74000  ,"MATLAB, R, Maths, Machine learning, Data science",48000.0,74000.0,Loughborough, England,On-site
+Instadeep,3.8,"Applied Research Scientist, Deep Learning for RNA Structure Prediction",30,69000 - 85000  ,"SQL, AWS, Docker, Machine learning, Data science",69000.0,85000.0,London, England,On-site
+Ecmwf,4.3,Scientist on EarthCARE Radar/Lidar Data Assimilation,30,36000 - 44000  ,"Azure, Java, Natural language processing, Root cause analysis, Python",36000.0,44000.0,Reading, England,On-site
+Hmgcc,4.2,Lead Data Scientist,14,71000 - 95000  ,"Data analysis skills, SQL, Machine learning, Data science, Communication skills",71000.0,95000.0,Milton Keynes, England,On-site
+Centre For Process Innovation,3.7,Research Engineer – Digital Technologies (Data Scientist),14,48000 - 91000  ,"Cloud infrastructure, Azure, Kubernetes, Spark, Git",48000.0,91000.0,Sedgefield, England,On-site
+Mvf,3.5,Senior Data Scientist,30,67000  ,"D3.js, Google Cloud Platform, SQL, Statistical analysis, AWS",67000.0,,London, England,On-site
+Synechron,4.4,AI/ML Engineer,12,30000 - 57000  ,"TensorFlow, Google Cloud Platform, AWS, Machine learning, Scala",30000.0,57000.0,London, England,On-site
+Charlotte Tilbury,3.9,Data Scientist - 12 Month Maternity Cover,30,55000  ,"Statistics, Go, Bootstrap, Google Cloud Platform, SQL",55000.0,,London, England,On-site
+Optimizely,4.3,Senior Data Scientist,30,40000 - 47000  ,"SAS, Data structures, R, Communication skills, Python",40000.0,47000.0,London, England,On-site
+Vodafone,4.3,Lead Data Scientist - 12 Month FTC,3,50000 - 65000  ,"Sales, Supply chain, Machine learning, Data science, Communication skills",50000.0,65000.0,London, England,On-site
+Spotify,4.1,Machine Learning Engineer II,5,40000 - 44000  ,"TensorFlow, Azure, Spark, Google Cloud Platform, SQL",40000.0,44000.0,London, England,On-site
+Monzo,4.1,Senior Decision Scientist,30,51000 - 73000  ,"Data structures, SQL, Statistical analysis, Machine learning, Mentoring",51000.0,73000.0,London, England,On-site
+Johnson & Johnson,3.8,Associate Statistical Programmer,10,96000 - 130000  ,"R, Computer skills, Data science, Communication skills",96000.0,130000.0,High Wycombe, England,On-site
+Causalens,4.2,Senior Applied Data Scientist - Causal AI,30,52000 - 70000  ,"TensorFlow, Multilingual, Machine learning, Deep learning, Natural language processing",52000.0,70000.0,London, England,On-site
+Gamingtec,3.2,Lead Data Scientist,13,80000 - 86000  ,"Project management, AI, Communication skills",80000.0,86000.0,London, England,On-site
+Lloyds Banking Group,3.3,Lead Data Scientist,20,31000 - 48000  ,"Power BI, Azure, Kubernetes, Big data, Git",31000.0,48000.0,Bristol, England,On-site
+"Medpace, Inc.",3.6,Senior Data Scientist,30,51000 - 65000  ,"NoSQL, Machine learning, Natural language processing, Communication skills, Python",51000.0,65000.0,London, England,On-site
+Tencent,2.9,NLP Speech Research Intern,30,46000 - 80000  ,"R, SQL, Statistical analysis, Maths, Deep learning",46000.0,80000.0,London, England,On-site
+Bell Integration,3.3,Technical Trainer – AI & Data,21,31000 - 58000  ,"Data analysis skills, AWS, Machine learning, Data science, Python",31000.0,58000.0,London, England,On-site
+Scottish Power,5.0,Artificial Intelligence / Machine Learning Specialist,24,90000  ,"TensorFlow, MATLAB, Azure, SAS, R",90000.0,,Glasgow, Scotland,On-site
+Apple,3.4,"AI/ML - Data Engineer (NLP/Speech), Siri and Information Intelligence",19,50000 - 80000  ,"TensorFlow, Git, C++, C, Machine learning",50000.0,80000.0,Cambridge," East of England, England",On-site
+Google,3.7,"Data Scientist, Generative AI, Google Cloud",5,61000 - 73000  ,"Go, Microservices, SQL, Machine learning, Deep learning",61000.0,73000.0,London, England,On-site
+"Surfline\Wavetrak, Inc.",4.0,Machine Learning Operations Associate,12,70000 - 110000  ,"Kubernetes, Software deployment, Data analysis skills, Google Cloud Platform, OOP",70000.0,110000.0,Plymouth, England,On-site
+Ibm,3.9,Data Scientist,4,69000 - 106000  ,"Supervising experience, Machine learning, Data science",69000.0,106000.0,London, England,On-site
+Samsung Electronics,4.0,Intern – Machine Learning (Speech) - Immediate Start,30,120000 - 156000  ,"SAS, R, SQL, C++, JavaScript",120000.0,156000.0,,United Kingdom,On-site
+Monzo,4.0,Lead Machine Learning Scientist,30,50000 - 67000  ,"Laboratory experience, Machine learning, Biochemistry, Deep learning, Software development",50000.0,67000.0,London, England,On-site
+Sprout.Ai,4.2,Data Scientist,30,40000 - 54000  ,"Power BI, R, Tableau, SQL, Analysis skills",40000.0,54000.0,London, England,On-site
+University Of Liverpool,3.7,Lecturer in Health Data Science,24,55000 - 72000  ,"Power BI, Supply chain, Google Cloud Platform, SQL, Analysis skills",55000.0,72000.0,Liverpool, England,On-site
+Heor,3.7,Senior Data Scientist / Statistician,30,130000 - 150000  ,"TensorFlow, Cloud architecture, Cassandra, Relational databases, DevOps",130000.0,150000.0,Cardiff, Wales,On-site
+Instadeep,3.7,Applied Research Scientist,30,95000 - 127000  ,"Business analysis, SQL, Maths, Machine learning, Distributed systems",95000.0,127000.0,London, England,On-site
+Toolstation,3.4,Customer Insight Analyst,24,59000 - 69000  ,"Project management, Machine learning",59000.0,69000.0,Bridgwater, England,On-site
+Geomiq,4.6,Data Analyst - Supply Chain,30,40000 - 47000  ,"Statistics, Business processes, Machine learning, APIs, Regression analysis",40000.0,47000.0,London, England,On-site
+Blis,5.0,Senior Data Science Engineer,30,36000 - 55000  ,"TensorFlow, Machine learning, Software development, Communication skills, Python",36000.0,55000.0,Edinburgh, Scotland,On-site
+Featurespace,3.8,Senior Data Scientist,30,60000 - 75000  ,Machine learning,60000.0,75000.0,Cambridge," East of England, England",On-site
+Google,2.9,"Program Manager, Machine Learning Data Operations",6,40000 - 60000  ,"TensorFlow, Power BI, Data modelling, Big data, Supply chain",40000.0,60000.0,London, England,On-site
+Starling Bank,4.0,Data Scientist (Marketing),30,150000  ,"Power BI, Azure, R, Google Cloud Platform, Tableau",150000.0,,London, England,On-site
+Artemis Recruits,3.7,Python Engineer for Machine Learning,30,50000 - 70000  ,"Machine learning, Mentoring, Natural language processing, IT, Data science",50000.0,70000.0,London, England,On-site
+University Of Oxford,3.3,Researcher in Healthcare AI and Machine Learning,10,102000  ,"Machine learning, Natural language processing, AI",102000.0,,Oxford, England,On-site
+O9 Solutions,3.8,Principal Data Scientist,6,67000 - 79000  ,"Power BI, Azure, Data mining, Supply chain, Spark",67000.0,79000.0,London, England,On-site
+Capgemini Invent,3.6,Consultant - Analytics & Artificial Intelligence - Data Science,5,43000 - 53000  ,"Data analysis skills, Analysis skills, Market research, Machine learning, Organisational skills",43000.0,53000.0,London, England,On-site
+Hmgcc (His Majesty’S Government Communications Centre),3.9,Lead Data Scientist,14,25000 - 40000  ,"Azure, Software deployment, SQL, AWS, Machine learning",25000.0,40000.0,Hanslope, England,On-site
+Pgsm Consulting,3.7,AI Scientist - Natural Language Processing,30,63000 - 80000  ,"Relational databases, Git, Google Cloud Platform, SQL, AWS",63000.0,80000.0,Reading, England,On-site
+Halfords,3.0,Group Supply Chain Data Scientist,30,33000 - 55000  ,"Power BI, R, Data analysis skills, SQL, Machine learning",33000.0,55000.0,Redditch, England,On-site
+Tiktok,4.0,"AI Data Service and Operations, Business Insights Analyst - T&S",2,89000 - 126000  ,"English, Machine learning, Mentoring, Communication skills, Teaching",89000.0,126000.0,London, England,On-site
+Sainsbury'S,3.7,Senior Data Scientist,7,37000 - 44000  ,"TensorFlow, Management, Supervising experience, Machine learning, Deep learning",37000.0,44000.0,London, England,On-site
+Assembly,4.3,"Partner, Data Science",30,62000 - 72000  ,"Underwriting, SAS, SQL, Python",62000.0,72000.0,London, England,On-site
+Razorbill Media,4.5,Senior Machine Learning Engineer,30,56000 - 73000  ,"Management, English, SQL, Presentation skills, Machine learning",56000.0,73000.0,,,Remote
+Datacamp,4.3,"Online Course Instructor - Machine Learning / Data Engineering (Part-Time, Freelance)",30,102000  ,"Power BI, Spark, R, Tableau, Java",102000.0,,London, England,On-site
+Isomorphic Labs,3.9,"Research Scientist, Machine Learning, London",30,49000 - 68000  ,"Project management, Data visualisation, Communication skills, Marketing",49000.0,68000.0,London, England,On-site
+Direct Line Group,3.8,Rescue Pricing Data Scientist,20,65000 - 102000  ,"Elasticsearch, Azure, Google Cloud Platform, Application development, AWS",65000.0,102000.0,London, England,On-site
+Icf,3.2,Senior Data Scientist,30,45000 - 60000  ,"Data mining, Sales, R, PaaS, Machine learning",45000.0,60000.0,London, England,On-site
+Cox Automotive,1.7,Senior Data Scientist,30,59000 - 70000  ,"Azure, Data mining, R, Google Cloud Platform, MongoDB",59000.0,70000.0,Manchester, England,On-site
+Deloitte,3.2,"Senior Consultant, Consultant, AI & Data, ConvergeCONSUMER Role, SAMA",30,51000 - 65000  ,"TensorFlow, Machine learning, Deep learning, Computer networking, AI",51000.0,65000.0,London, England,On-site
+Vml,4.0,Lead AI & Data Scientist,24,35000 - 60000  ,"Cloud infrastructure, Git, English, Analysis skills, Docker",35000.0,60000.0,London, England,On-site
+Crosslake Technologies,3.4,Lead AI & Data Scientist,21,40000 - 95000  ,"TensorFlow, Data mining, Data structures, Java, C++",40000.0,95000.0,Manchester, England,On-site
+Axa Uk,4.1,Data Science & AI Manager,24,36000 - 44000  ,"Data mining, Data structures, Java, AWS, C++",36000.0,44000.0,Glasgow, Scotland,On-site
+Reqiva Ltd,3.2,Machine Learning Consultant,21,58000 - 75000  ,"OOP, Machine learning, Communication skills, Python",58000.0,75000.0,Cambridge," East of England, England",On-site
+Instadeep,3.6,"Applied Research Scientist, Molecular Simulation",30,62000 - 94000  ,"Business development, Data science",62000.0,94000.0,London, England,On-site
+Amazon Development Centre (Scotland) Limited,3.6,"Applied Scientist , ADSP: Campaign & Creative",12,63000 - 95000  ,"Analysis skills, Machine learning, Google Search Console, Communication skills, Python",63000.0,95000.0,London, England,On-site
+Amazon Development Centre (London) Limited,2.9,"Applied Scientist, Personalization",19,50000 - 61000  ,"Kubernetes, Spark, AWS, Docker, Machine learning",50000.0,61000.0,Edinburgh, Scotland,On-site
+G-Research,3.8,Machine Learning Engineer,30,35000 - 57000  ,"Analysis skills, Project management, Data management, Product management, Scrum",35000.0,57000.0,London, England,On-site
+Dataart,4.0,Principal Consultant of Data & Analytics Strategy and Technology,30,56000 - 91000  ,"Analysis skills, Project management, Project management methodology, AI, Leadership",56000.0,91000.0,London, England,On-site
+Webtures,3.5,AI Analyst,12,140000  ,"TensorFlow, Deep learning, Natural language processing, AI, Debugging",140000.0,,London, England,On-site
+Roke Manor Research Limited,3.5,Data Science Engineer,30,24000 - 43000  ,"Data mining, R, Machine learning, GitHub, Agile",24000.0,43000.0,Manchester, England,On-site
+Frasers Group,3.8,Data Product Owner,30,69000  ,"Power BI, Social media management, Data analysis skills, Tableau, Financial analysis",69000.0,,London, England,On-site
+Adaptive8,4.1,Data & AI Platform Lead,11,58000 - 68000  ,"Power BI, Data mining, R, Alteryx, Tableau",58000.0,68000.0,London, England,On-site
+Meta,3.6,"Research Scientist, NLP, GenAI (PhD)",30,34000 - 49000  ,"Presentation skills, Data management, Product management, APIs, Data science",34000.0,49000.0,London, England,On-site
+Nhs Midlands And Lancashire Commissioning Support Unit,3.7,Lead Data Scientist,20,50000 - 89000  ,"Elasticsearch, Cloud infrastructure, Azure, NoSQL, Google Cloud Platform",50000.0,89000.0,Birmingham, England,On-site
+Tiktok,4.3,"AI Data Service And Operations- Business Analyst, Trust and Safety",2,67000 - 90000  ,"SQL, AWS, Presentation skills, Machine learning, AI",67000.0,90000.0,London, England,On-site
+Pwc Uk,3.7,Digital Audit - Data Analytics - Senior Associate,24,32000 - 46000  ,"C#, Microsoft SQL Server, Java, SQL, C++",32000.0,46000.0,London, England,On-site
+Iquw,4.2,Head of Data & Analytics,30,50000 - 70000  ,"Statistics, Spark, Data analysis skills, Machine learning, Natural language processing",50000.0,70000.0,London, England,On-site
+Daintta,3.8,Lead Data Scientist,13,100000 - 112000  ,"TensorFlow, Azure, Kubernetes, English, Google Cloud Platform",100000.0,112000.0,Cheltenham, England,On-site
+Sdg Group,4.2,Senior Data Scientist / AI Engineer / ML Engineer,30,70000 - 110000  ,"R, Microsoft Office, SQL, Statistical analysis, Machine learning",70000.0,110000.0,Milton Keynes, England,On-site
+Eka Finance,3.7,"Quantitative Data Scientist / London / New York / £150,000 + Benefits",12,65000 - 85000  ,"R, SQL, Statistical analysis, Machine learning, Natural language processing",65000.0,85000.0,London, England,On-site
+Ripjar,4.3,Data Scientist - Core Analytics,30,60000 - 64000  ,"Ukrainian, English, Communication skills",60000.0,64000.0,London, England,On-site
+Skm Group,3.3,Senior Machine Learning Engineer,24,49000 - 70000  ,"Data mining, D3.js, Software deployment, R, SQL",49000.0,70000.0,,,Remote
+Vitality,3.9,Head of VitalityLife Data Science,30,47000 - 70000  ,"SAS, R",47000.0,70000.0,London, England,On-site
+Google,3.7,"Staff Data Scientist Manager, Generative AI, Google Cloud",3,45000  ,"SAS, Software deployment, Spark, R, SQL",45000.0,,London, England,On-site
+Ecmwf,3.9,Scientist/Senior Scientist – Atmospheric physical processes in data assimilation,30,39000 - 44000  ,"TensorFlow, Git, Machine learning, Agile, AI",39000.0,44000.0,Reading, England,On-site
+Vertex Pharmaceuticals,4.1,Sr. Data Scientist - NLP/GenAI,30,68000 - 91000  ,"Azure, Data mining, D3.js, AWS, Presentation skills",68000.0,91000.0,Paddington, England,On-site
+Iqvia,4.0,Principal Biostatistician,16,41000 - 47000  ,"Data structures, C++, C, Machine learning, Natural language processing",41000.0,47000.0,,,Remote
+Aviva,3.9,Data Scientist,30,58000 - 95000  ,"R, Statistical analysis, Data science, Python",58000.0,95000.0,Norwich, England,On-site
+Carwow,3.8,Senior Data Scientist,13,35000 - 60000  ,"TensorFlow, R, Git, Tableau, SQL",35000.0,60000.0,London, England,On-site
+Dx Compliance Solutions,3.6,Senior Data Scientist,30,46000 - 59000  ,"TensorFlow, Git, Google Cloud Platform, SQL, AWS",46000.0,59000.0,Glasgow, Scotland,On-site
+Binance,5.0,Senior Data Scientist-Large Language Models,30,34000 - 80000  ,"Financial services, Data science, AI, Communication skills",34000.0,80000.0,London, England,On-site
+University Of The West Of England,3.3,Lecturer in Data Analytics,16,33000 - 34000  ,"Azure, Kubernetes, NoSQL, English, Google Cloud Platform",33000.0,34000.0,Frenchay, England,On-site
+Brainstation,3.7,"Associate Educator, Data Scientist",30,55000  ,"SAS, R, Tableau, SQL, Product management",55000.0,,London, England,On-site
+Starling Bank,4.2,Data Scientist (Fincrime),30,47000 - 82000  ,"Power BI, Azure, R, NoSQL, Google Cloud Platform",47000.0,82000.0,Manchester, England,On-site
+Mesh-Ai,4.2,Director of AI and Data Science,30,62000 - 72000  ,"Machine learning, Natural language processing, Data science, Python",62000.0,72000.0,London, England,On-site
+Skm Group,2.3,Senior GenAI / Generative AI Engineer,24,75000 - 105000  ,"Big data, R, SQL, Python",75000.0,105000.0,,,Remote
+Roku,3.8,Senior Data Scientist - Mobile,18,92000 - 170000  ,"TensorFlow, Software deployment, Spark, Machine learning, Natural language processing",92000.0,170000.0,Manchester, England,On-site
+Bizclik Media,4.0,Data and AI Engineer,30,70000 - 110000  ,"TensorFlow, Maths, Machine learning, Regression analysis, Predictive analytics",70000.0,110000.0,London, England,On-site
+Datasource,4.0,DV Cleared Data Scientist,30,35000 - 55000  ,"Power BI, R, Tableau, SQL, Presentation skills",35000.0,55000.0,Manchester, England,On-site
+Expedia Partner Solutions,3.8,Analytics Engineer III - Data Science,30,52000 - 93000  ,"Data mining, Spark, R, Data analysis skills, NoSQL",52000.0,93000.0,London, England,On-site
+Jpmorgan Chase & Co,3.7,Applied AI Associate - Markets Operations,30,45000 - 82000  ,"MATLAB, R, Java, C++, Perl",45000.0,82000.0,,United Kingdom,On-site
+Chubb,3.5,Senior Data Scientist,30,85000  ,"Presentation skills, Data management, Product management, APIs, Data science",85000.0,,London, England,On-site
+Dambuster Studios,4.0,LEAD Data Scientist,30,44000 - 65000  ,"TensorFlow, Azure, DevOps, Spark, Google Cloud Platform",44000.0,65000.0,Nottingham, England,On-site
+Collab. Recruitment Ltd,3.4,Senior Data Scientist,30,73000 - 85000  ,"Adobe Flash, Machine learning, Technical writing",73000.0,85000.0,London, England,On-site
+University Of Cambridge,3.6,Research Associate - Bioinformatics/Data Science (Vassiliou Lab) (Fixed Term),6,40000 - 72000  ,"TensorFlow, SQL, Machine learning, Data science, Communication skills",40000.0,72000.0,Cambridge," East of England, England",On-site
+Iquw Group,3.9,Head of Data & Analytics,30,50000 - 60000  ,"Qualitative analysis, Taxonomy, Data management, Metadata, Quantitative analysis",50000.0,60000.0,London, England,On-site
+Capco,4.1,Senior Data Scientist,30,50000 - 90000  ,"Power BI, R, Alteryx, Microsoft SQL Server, SQL",50000.0,90000.0,London, England,On-site
+Speechmatics,4.4,Staff Machine Learning Scientist,30,55000 - 71000  ,"Azure, Spark, NoSQL, Google Cloud Platform, Java",55000.0,71000.0,London, England,On-site
+Castleton Commodities International,4.2,"Associate, Data Science Analyst – Global Oil Markets (Hybrid - 3/2 Work Schedule)",30,75000  ,"Azure, Relational databases, Big data, NoSQL, Google Cloud Platform",75000.0,,London, England,On-site
+Capgemini Invent,3.4,Senior Consultant - Data & AI Strategy - Data Management,5,40000 - 60000  ,"Signal processing, English, Software development, Agile, Communication skills",40000.0,60000.0,London, England,On-site
+Pwc Uk,4.0,Digital Audit Manager - Data Analytics,24,51000 - 69000  ,"TensorFlow, Git, Docker, Machine learning, Communication skills",51000.0,69000.0,Manchester, England,On-site
+Capgemini Invent,3.3,Consultant - Analytics & Artificial Intelligence - Data & AI Architect,5,36000 - 48000  ,"Data modelling, IT, Data science",36000.0,48000.0,London, England,On-site
+Symphonyai,4.3,Senior Big Data Developer,19,42000 - 66000  ,"TensorFlow, Machine learning, Deep learning, Software development, APIs",42000.0,66000.0,London, England,On-site
+Octopus Energy Group,3.7,Electrical Power Systems Engineer (Data Science),13,69000 - 85000  ,"TensorFlow, Statistics, Azure, Google Cloud Platform, AWS",69000.0,85000.0,Manchester, England,On-site
+Bumble Inc.,3.6,"Software Engineer, Machine Learning",30,39000 - 66000  ,"Azure, SQL, Machine learning, Data science, Communication skills",39000.0,66000.0,London, England,On-site
+Bae Systems,5.0,Data Science Architect,30,90000 - 130000  ,"Performance tuning, Analysis skills, Maths, Machine learning, Distributed systems",90000.0,130000.0,Preston," North West England, England",On-site
+Instadeep,3.6,"Research Scientist, Machine Learning and Computational Biology",30,43000 - 46000  ,"Product development, Machine learning, Natural language processing, Agile",43000.0,46000.0,London, England,On-site
+Deloitte,4.2,"Consultant - Senior Consultant, Data Science and Machine Learning, AI & Data, Defence & Security",25,78000 - 110000  ,"Data modelling, Azure, Big data, Spark, Google Cloud Platform",78000.0,110000.0,Bristol, England,On-site
+Pei Group,4.9,Principal Data Scientist,30,85000  ,"TensorFlow, MATLAB, Microsoft Excel, Visual Studio, Spark",85000.0,,London, England,On-site
+Jpmorgan Chase & Co,3.8,Machine Learning Scientist - Time Series Reinforcement Learning - Vice President - Machine Learning Center of Excellence,30,43000 - 60000  ,"Mandarin, Rust, C++, Distributed systems, Python",43000.0,60000.0,,United Kingdom,On-site
+Linktree,4.2,"ML Engineer, Data & Machine Learning",30,51000 - 80000  ,"TensorFlow, Git, Docker, Machine learning, Communication skills",51000.0,80000.0,London, England,On-site
+Itv Jobs,3.9,Head of Data and Machine Learning Engineering,10,56000 - 120000  ,"Data mining, Data structures, Java, C++, Machine learning",56000.0,120000.0,London, England,On-site
+Qa Limited,4.0,Senior learning Specialist - Data Science,30,38000 - 44000  ,"Statistics, Project management, Product management, AI, Communication skills",38000.0,44000.0,Cheltenham, England,On-site
+Transform Talent Limited,3.0,Data science - mandarin speaking,24,42000 - 69000  ,"Power BI, Azure, Data mining, R, SQL",42000.0,69000.0,London, England,On-site
+Bumble Inc.,4.2,Machine Learning Engineer - AI Discovery,30,60000 - 70000  ,"CRM software, Power BI, Social media management, R, Tableau",60000.0,70000.0,London, England,On-site
+Amazon Development Centre (London) Limited,3.5,"Applied Scientist, Contextual Ads",26,31000 - 46000  ,"Azure, R, Google Cloud Platform, AWS, APIs",31000.0,46000.0,London, England,On-site
+Faculty,3.5,Faculty Fellowship - AI Product (October 2024),5,57000 - 82000  ,"Data modelling, R, Data analysis skills, Tableau, SQL",57000.0,82000.0,London, England,On-site
+Arch Capital Group Ltd.,3.5,Data Science Manager,30,33000 - 42000  ,"Power BI, Microsoft Excel, Procurement, Supply chain, Data analysis skills",33000.0,42000.0,Birmingham, England,On-site
+Reo Digital,4.0,Data & Analytics Lead,30,94000 - 115000  ,"SQL, Team management, Driving, IT, Data science",94000.0,115000.0,London, England,On-site
+Optima Partners,3.4,Senior/Lead Health Data Scientist (Statistical Genetics...,30,48000 - 91000  ,"Machine learning, Teaching",48000.0,91000.0,London, England,On-site
+Learna Ltd,4.1,Data Analytics Manager,19,120000 - 156000  ,"TensorFlow, SQL, Machine learning, Data science, Communication skills",120000.0,156000.0,Llanishen," Monmouthshire, Wales",On-site
+National Grid,3.5,Associate Analytics & Reporting Specialist,7,70000 - 110000  ,"Power BI, R, Tableau, SQL, Presentation skills",70000.0,110000.0,Warwick," West Midlands, England",On-site
+Marshmallow,4.0,Principal Data Scientist - Claims,30,55000 - 91000  ,"Power BI, Microsoft Excel, Business intelligence, Procurement, Alteryx",55000.0,91000.0,London, England,On-site
+University Of Central Lancashire,3.8,Lecturer in Computer Science (AI/Machine Learning/Data Science),5,50000 - 90000  ,"TensorFlow, Data mining, Big data, Spark, R",50000.0,90000.0,Preston," North West England, England",On-site
+Castleton Commodities International,4.1,"Associate, Data Science Analyst - EU Energy Markets (Hybrid - 3/2 Work Schedule)",30,36000 - 50000  ,"Data analysis skills, Laboratory information management systems, English, Project management, Data management",36000.0,50000.0,London, England,On-site
+Deep Silver Dambuster Studios,4.9,Lead Data Scientist,30,45000 - 94000  ,"SAS, R",45000.0,94000.0,Nottingham, England,On-site
+National Grid,4.1,Analytics & Reporting Specialist,7,36000 - 56000  ,"Big data, Statistical analysis, Machine learning, Systems engineering, Python",36000.0,56000.0,Warwick," West Midlands, England",On-site
+Galytix,3.4,Sr. Data Scientist,30,45000 - 86000  ,"TensorFlow, MATLAB, Machine learning, Natural language processing, Python",45000.0,86000.0,London, England,On-site
+Lonza,4.1,Head of Data Insights,30,70000 - 82000  ,"Azure, Big data, Spark, R, SQL",70000.0,82000.0,Manchester, England,On-site
+Iqvia,4.3,Principal Biostatistician (FSP - Permanent Homebased),30,55000 - 65000  ,"TensorFlow, Spark, R, Git, Google Cloud Platform",55000.0,65000.0,,,Remote
+University Of Cambridge,3.9,Research Associate in CASU Data Science,20,54000 - 71000  ,"Data mining, Software deployment, Change management, Machine learning, Data science",54000.0,71000.0,Cambridge," East of England, England",On-site
+Mbda,3.8,Machine Learning Algorithm Developer,30,40000 - 45000  ,"Product development, Data science, Communication skills",40000.0,45000.0,Stevenage, England,On-site
+The Aa,4.2,Data Science Manager,6,50000 - 61000  ,"TensorFlow, Data mining, Data structures, Machine learning, Deep learning",50000.0,61000.0,London, England,On-site
+Brainstation,4.1,"Educator, Data Scientist",30,70000 - 80000  ,"TensorFlow, Elasticsearch, Data mining, Data structures, Spark",70000.0,80000.0,London, England,On-site
+Cervello Inc,4.2,"Global COE Lead, AI and Data Science",30,40000 - 63000  ,"TensorFlow, Analysis skills, Machine learning, Deep learning, Natural language processing",40000.0,63000.0,London, England,On-site
+Bumble Inc.,4.2,"Data Science Manager, Product Analytics/ Core DS",11,47000 - 69000  ,"TensorFlow, Analysis skills, Machine learning, Google Search Console, AI",47000.0,69000.0,London, England,On-site
+Google,4.2,"Research Engineer, AI/Machine Learning",25,50000 - 100000  ,"Data analysis skills, Tableau, SQL, Warehouse experience, IT",50000.0,100000.0,London, England,On-site
+Amazon Development Centre (Scotland) Limited,3.4,"Applied Scientist, Amazon Ads",30,26000 - 37000  ,"Azure, C#, Java, C++, C",26000.0,37000.0,London, England,On-site
+Luminance Technologies,3.7,Machine Learning Research Engineer,30,137000 - 149000  ,"TensorFlow, R, Machine learning, Team management, Mentoring",137000.0,149000.0,Cambridge," East of England, England",On-site
+Webtures,4.4,Machine Learning Specialist,12,50000 - 55000  ,"Sales, Supply chain, Machine learning, Data science, Communication skills",50000.0,55000.0,London, England,On-site
+Lime,3.9,Transportation Policy & Analytics Internship,10,90000 - 143000  ,"Azure, Internet of things, Kanban, SQL, AWS",90000.0,143000.0,,,Remote
+Microsoft,3.8,Principal Applied Scientist - Search & Recommendation,30,61000 - 73000  ,"Power BI, Microsoft Excel, Sales, English, SQL",61000.0,73000.0,London, England,On-site
+Fxcompared,3.4,Data Analytics Manager,30,42000 - 69000  ,"Azure, Kubernetes, DevOps, NoSQL, Git",42000.0,69000.0,London, England,On-site
+Causalens,5.0,Applied Data Scientist - Causal AI,30,24000 - 28000  ,"Software deployment, AWS, Machine learning, Neo4j, Data visualisation",24000.0,28000.0,London, England,On-site
+Capgemini Invent,4.1,Management Consultant -Digital Engineering Industrial Data & AI/Digital Twins,18,47000 - 67000  ,"Statistical analysis, Machine learning, Data science, Data visualisation, Leadership",47000.0,67000.0,London, England,On-site
+Edgewell Personal Care Brands,4.4,Data & Analytics Manager,5,45000 - 86000  ,"Machine learning, APIs, Communication skills, Python",45000.0,86000.0,High Wycombe, England,On-site
+Zonda Home,3.9,Machine Learning Engineer II,14,52000 - 93000  ,"Jira, Software deployment, R, SQL, Analysis skills",52000.0,93000.0,Glasgow, Scotland,On-site
+Globebyte,3.0,Machine Learning Engineer,30,36000 - 50000  ,"AWS, Machine learning, Python",36000.0,50000.0,,,Remote
+Zapp,3.8,Director of Data Science,30,56000 - 104000  ,"Statistics, R, Data analysis skills, SQL, Analysis skills",56000.0,104000.0,London, England,On-site
+Lendable,3.8,Senior Data Science Manager (US Products),20,30000 - 46000  ,"TensorFlow, Data modelling, Azure, DevOps, Data structures",30000.0,46000.0,London, England,On-site
+B&Q,4.0,Data Science Manager,30,100000 - 111000  ,"TensorFlow, Software deployment, Machine learning, APIs, Cloud computing",100000.0,111000.0,Eastleigh, England,On-site
+Connex One,4.1,Machine Learning Engineer,30,45000  ,"TensorFlow, Git, Google Cloud Platform, SQL, AWS",45000.0,,Manchester, England,On-site
+Chubb,3.7,Lead Operations Research Data Scientist,12,54000 - 68000  ,"TensorFlow, Software deployment, DevOps, System design, Test-driven development",54000.0,68000.0,London, England,On-site
+Bjss,3.8,Machine Learning Engineer,28,50000 - 62000  ,"Management, Machine learning, Distributed systems, Quantitative analysis, Leadership",50000.0,62000.0,Cardiff, Wales,On-site
+Awtg,3.7,AI / ML Engineers,30,46000 - 64000  ,"Data modelling, Data mining, R, SQL, Machine learning",46000.0,64000.0,London, England,On-site
+Starling Bank,4.2,Data Scientist (Fincrime),30,112000 - 127000  ,"TensorFlow, Maths, Machine learning, APIs, Mac OS",112000.0,127000.0,London, England,On-site
+Pandora Jewelry,3.9,Data Scientist,30,41000 - 49000  ,"TensorFlow, R, Machine learning, Team management, Mentoring",41000.0,49000.0,London, England,On-site
+Meta,4.1,"Data Science Manager, Privacy Areas",27,40000  ,"TensorFlow, C++, Maths, Machine learning, Deep learning",40000.0,,London, England,On-site
+Ministry Of Defence,3.2,DE&S Data Science Specialist,28,48000 - 90000  ,"Azure, Pentaho, Big data, Spark, NoSQL",48000.0,90000.0,Bristol, England,On-site
+Apple,4.0,"SWE - GPU ML Engineer, GGD",11,54000 - 70000  ,"Data analysis skills, Java, Scala, Natural language processing, Communication skills",54000.0,70000.0,London, England,On-site
+Fxc Intelligence,3.8,Data Analytics Manager,30,56000 - 66000  ,Machine learning,56000.0,66000.0,London, England,On-site
+Playstation Global,4.0,Machine Learning Engineer for Game Technology,30,75000  ,"TensorFlow, Azure, Kubernetes, Software deployment, Google Cloud Platform",75000.0,,London, England,On-site
+Dataspartan Consulting,3.7,BIG DATA ARCHITECT,30,37000 - 48000  ,"R, Git, SQL, Telecommunication, Agile",37000.0,48000.0,London, England,On-site
+Thomson Reuters,3.9,"Applied Scientist, NLP",30,36000 - 67000  ,"SAS, Data structures, R, Communication skills, Python",36000.0,67000.0,London, England,On-site
+University Of Liverpool,4.0,Research Fellow in AI and Machine Learning for Materials Discovery (AlChemy) Grade 7,13,60000 - 85000  ,"Alteryx, SQL, Machine learning, Cloud computing, Communication skills",60000.0,85000.0,Liverpool, England,On-site
+Capgemini,4.3,Senior Data Scientist/AI Engineer,30,46000 - 97000  ,"Azure, Bootstrap, Software deployment, Spark, Google Cloud Platform",46000.0,97000.0,London, England,On-site
+Ghd,3.7,"Advisor, Data Science Management Consultant",30,68000 - 73000  ,"Azure, Software deployment, Google Cloud Platform, Business development, AWS",68000.0,73000.0,London, England,On-site
+University Of Ulster,4.0,Research Associate in Data Science - Smart Manufacturing Data Hub (2 posts),18,45000 - 55000  ,"OOP, Machine learning, Deep learning, Natural language processing, Data science",45000.0,55000.0,Derry, Northern Ireland,On-site
+Johnson & Johnson,3.9,Experienced Statistical Programmer,10,27000 - 61000  ,"Statistics, Azure, SAS, Big data, Software deployment",27000.0,61000.0,High Wycombe, England,On-site
+Rac,4.6,Operations Lead Data Scientist,30,55000 - 72000  ,"Azure, Big data, Spark, R, Data analysis skills",55000.0,72000.0,Walsall, England,On-site
+Databricks,4.1,Big Data Solutions Architect,30,67000 - 85000  ,"Machine learning, Mentoring, IT, Leadership",67000.0,85000.0,London, England,On-site
+Capgemini Invent,3.3,Director - Data Science,10,27000 - 43000  ,"Azure, DevOps, Google Cloud Platform, Java, AWS",27000.0,43000.0,London, England,On-site
+G-Research,3.9,Machine Learning Researcher,30,28000  ,"Machine learning, Deep learning, Natural language processing, Communication skills, Graph databases",28000.0,,London, England,On-site
+Amazon Uk Services Ltd. - A10,3.8,Sr. Applied Scientist - Global Operational Excellence,25,83000 - 112000  ,"TensorFlow, Software deployment, Git, Machine learning, Legal drafting",83000.0,112000.0,London, England,On-site
+Awin,3.1,Data Engineer (AI/ML),5,67000 - 90000  ,"Machine learning, Organisational skills",67000.0,90000.0,London, England,On-site
+Spotify,4.2,Machine Learning Engineering Manager,30,38000  ,"Data mining, R, SQL, Statistical analysis, Machine learning",38000.0,,London, England,On-site
+Roke Manor Research Limited,4.0,Data Science Lead,30,80000 - 119000  ,"TensorFlow, Machine learning, Deep learning, Natural language processing, Software development",80000.0,119000.0,Manchester, England,On-site
+G-Research,3.9,Natural Language Processing Researcher,30,40000 - 75000  ,"C#, Microsoft SQL Server, Java, SQL, C++",40000.0,75000.0,London, England,On-site
+Genie Ai,3.8,Senior Machine Learning Research Scientist,30,46000 - 54000  ,"Business development, Machine learning, Systems engineering, Agile, Data science",46000.0,54000.0,London, England,On-site
+The University Of Manchester,3.7,Research Associate or Research Fellow in Machine Learning,4,45000 - 90000  ,"Business analysis, Analysis skills, Machine learning, Quantitative analysis, Python",45000.0,90000.0,Manchester, England,On-site
+Blue Education,4.0,AI Engineer,30,62000 - 72000  ,"Statistical software, Power BI, Microsoft Excel, Azure, SAS",62000.0,72000.0,London, England,On-site
+Tripadvisor,5.0,"Machine Learning Engineer II - Content, NLP, LLM",30,47000 - 70000  ,"Machine learning, Deep learning, Natural language processing, AI",47000.0,70000.0,London, England,On-site
+Eka Finance,2.7,Cross Asset Data Scientist / NY / London/ Asia,12,82000 - 107000  ,"Big data, Spark, R, Apache Hive, Tableau",82000.0,107000.0,London, England,On-site
+Roke Manor Research Limited,3.8,"Head of Profession – Artificial Intelligence, Machine Learning and Data Science",14,47000 - 60000  ,"Power BI, Azure, Relational databases, QlikView, Tableau",47000.0,60000.0,Romsey, England,On-site
+Choreograph,4.0,Senior Data Scientist,30,70000 - 160000  ,"Clinical research, XML, SAS, Data structures, Project management",70000.0,160000.0,London, England,On-site
+Jpmorgan Chase & Co,4.1,HR Data and Analytics - Insights and Product Delivery - Senior Associate,15,33000 - 54000  ,"Azure, Sales, Google Cloud Platform, Business development, AWS",33000.0,54000.0,,United Kingdom,On-site
+Relx,3.8,Director of Data Science,20,50000 - 75000  ,"Data analysis skills, Project management, Machine learning, Agile, Business requirements",50000.0,75000.0,Farringdon, England,On-site
+Transunion,3.9,Data Science Platform Engineer,19,70000 - 84000  ,"Programme management, Waterfall, Big data, Software development, Project management methodology",70000.0,84000.0,Leeds, England,On-site
+Ey,4.1,"Senior Consultant, Data Engineering, Data & Analytics, Assurance, Belfast",3,36000 - 50000  ,"R, Presentation skills, Machine learning, Python",36000.0,50000.0,Belfast, Northern Ireland,On-site
+Icon,4.0,Statistical Programmer II (Home based in EMEA),11,75000 - 95000  ,"Data modelling, Kubernetes, Big data, Spark, Machine learning",75000.0,95000.0,,United Kingdom,On-site
+Capgemini Invent,4.2,Managing Consultant - Data & AI Strategy - Data Management,30,64000 - 95000  ,"TensorFlow, Azure, Big data, DevOps, Spark",64000.0,95000.0,London, England,On-site
+The Random House Group Limited,3.9,AI Applications Specialist (18-month FTC),18,46000 - 70000  ,"Machine learning, Deep learning, Natural language processing, AI, Python",46000.0,70000.0,London, England,On-site
+Apple,3.5,Engineering Programme Manager - Marketing Analytics,24,58000 - 91000  ,"Azure, Google Cloud Platform, AWS, Business requirements, Communication skills",58000.0,91000.0,London, England,On-site
+Comind,4.0,Senior Data Scientist,30,49000 - 61000  ,"Data mining, Java, PHP, C++, C",49000.0,61000.0,London, England,On-site
+Every Cure,4.6,Machine Learning Engineer,30,48000 - 56000  ,"English, Machine learning, Deep learning, IT, Communication skills",48000.0,56000.0,London, England,On-site
+Bigspark,3.3,AI Engineer,30,55000 - 75000  ,"TensorFlow, Azure, Go, Kubernetes, Software deployment",55000.0,75000.0,Nottingham, England,On-site
+Meta,4.2,"Research Engineer, Language - Generative AI",30,38000 - 41000  ,"SQL, APIs, Python",38000.0,41000.0,London, England,On-site
+Choreograph,3.4,"SVP, Product (Advanced Analytics)",14,45000 - 86000  ,"Data mining, Teaching",45000.0,86000.0,London, England,On-site
+Meta,3.8,"Software Engineer, Machine Learning",30,63000 - 73000  ,"TensorFlow, Image processing, Signal processing, Kubernetes, Git",63000.0,73000.0,London, England,On-site
+Instadeep,4.2,"Senior Applied Research Scientist, Deep Learning for RNA",30,45000 - 65000  ,Machine learning,45000.0,65000.0,London, England,On-site
+Capgemini,3.9,Principal Data Scientist/Artificial Intelligence Engineer,30,55000 - 70000  ,"Kubernetes, AWS, Maths, Docker, Machine learning",55000.0,70000.0,London, England,On-site
+Marshmallow,4.1,"Senior Pricing Data Scientist, Retail pricing team",7,56000 - 95000  ,"TensorFlow, Performance tuning, Azure, Kubernetes, Big data",56000.0,95000.0,London, England,On-site
+University Of Sheffield,4.0,Lecturer / Senior Lecturer in Data Science,28,76000 - 94000  ,"Azure, Machine learning, Deep learning",76000.0,94000.0,Sheffield, England,On-site
+Onfido,4.1,Senior Applied Scientist (Computer Vision / Machine Learning),30,70000 - 125000  ,"Machine learning, Python, Arduino, Raspberry Pi",70000.0,125000.0,,,Remote
+Grasp,4.3,ML Engineer,30,80000 - 116000  ,"Kubernetes, Google Cloud Platform, Statistical analysis, Machine learning, Natural language processing",80000.0,116000.0,London, England,On-site
+Boon Global,5.0,Machine Learning Engineer - NLP,10,70000 - 90000  ,"Kubernetes, DevOps, OOP, AWS, Machine learning",70000.0,90000.0,London, England,On-site
+"World Wide Technology Holding, Llc",3.0,AI Operations Specialist,28,90000 - 100000  ,"Microsoft Excel, Financial report writing, Tableau, Analysis skills, Data visualisation",90000.0,100000.0,London, England,On-site
+Moneybox,3.7,Machine Learning Engineer / Researcher,19,32000 - 50000  ,"Cloud infrastructure, Azure, Kubernetes, English, Google Cloud Platform",32000.0,50000.0,London, England,On-site
+University Of Nottingham,4.1,Research Associate/Fellow in (a) Experimental High Throughput Materials Discovery OR (b) Computational Materials with Machine Learning (Fixed term),7,85000  ,"Software deployment, AWS, Presentation skills, AI",85000.0,,Nottingham, England,On-site
+Bumble Inc.,3.4,Machine Learning Engineer (NLP) - Trust & Safety,30,36000 - 44000  ,"TensorFlow, Big data, Analysis skills, Maths, Machine learning",36000.0,44000.0,London, England,On-site
+Draftkings,4.3,"Manager, Data Science Engineering",30,70000 - 90000  ,"Management, Machine learning, Data science, Python, Time management",70000.0,90000.0,London, England,On-site
+Dexcom,3.7,Marketing Analytics Lead,30,49000 - 100000  ,"Jira, Kubernetes, Spark, Trello, Docker",49000.0,100000.0,,,Remote
+Canonical,3.7,"Python and Kubernetes Software Engineer - Data, AI/ML & Analytics",30,98000 - 109000  ,"C++, Machine learning, Python",98000.0,109000.0,Douglas, Scotland,On-site
+Capgemini Invent,5.0,Senior Consultant Data & AI Strategy - Operating Model,11,85000 - 110000  ,"TensorFlow, Azure, English, Google Cloud Platform, AWS",85000.0,110000.0,London, England,On-site
+Jpmorgan Chase & Co,2.7,NLP / LLM Scientist - Applied AI ML Lead - Machine Learning Centre of Excellence,30,43000 - 60000  ,"TensorFlow, Data modelling, Data structures, Machine learning",43000.0,60000.0,,United Kingdom,On-site
+Experian,3.5,Mid-Level Analytics Consultant - ID&F,30,29000 - 59000  ,"Jira, Power BI, Data structures, Tableau, SQL",29000.0,59000.0,Nottingham, England,On-site
+Medtronic,2.9,Data & AI Platform Product Manager,25,47000  ,"Google Cloud Platform, AWS, C++, Maths, C",47000.0,,London, England,On-site
+Vicon,4.0,Machine Learning Engineer,5,52000 - 55000  ,"Data analysis skills, Statistical analysis, Machine learning, Data science, Communication skills",52000.0,55000.0,Botley, England,On-site
+Natural History Museum,3.6,AI / ML Engineer,10,70000  ,"Software deployment, AWS, Docker, Machine learning, Deep learning",70000.0,,London, England,On-site
+Synthesized,4.0,Machine Learning Engineer,30,56000 - 95000  ,"Big data, Machine learning, Deep learning, Cloud computing, Data science",56000.0,95000.0,London, England,On-site
+Quantspark,3.8,Analytics Consultant,30,55000 - 71000  ,"R, Data analysis skills, Machine learning, Predictive analytics, Data science",55000.0,71000.0,London, England,On-site
+Causalens,4.2,Machine Learning Engineer,30,83000 - 88000  ,"TensorFlow, TCP, Fortran, C++, C",83000.0,88000.0,London, England,On-site
+Jpmorgan Chase & Co,3.1,"Vice President, Applied Artificial Intelligence & Machine Learning Lead, Markets Operations",2,50000  ,"Data analysis skills, Maintenance, SQL, Database management, C",50000.0,,,United Kingdom,On-site
+Vaarst,4.1,Machine Learning Engineer,27,40000  ,"TensorFlow, Machine learning, Communication skills, Python",40000.0,,Bristol, England,On-site
+Choreograph,3.7,Head of Data Science - Global Solutions,17,100000 - 120000  ,"Elasticsearch, Spark, R, NoSQL, Google Cloud Platform",100000.0,120000.0,London, England,On-site
+Novartis,4.0,Senior Principal Data Scientist,30,70000 - 84000  ,"Statistical software, R, English, Machine learning, Public health",70000.0,84000.0,London, England,On-site
+Hewlett Packard Enterprise,4.0,Research Engineer AI for Isambard - AI Advanced Collaboration Center,19,64000 - 96000  ,"ASP.NET, Power BI, ERP systems, Quality management, SQL",64000.0,96000.0,Bristol, England,On-site
+Wikimedia Foundation,4.1,"Senior Manager, Fundraising Data & Analytics",17,60000 - 80000  ,"R, Business analysis, Data analysis skills, SQL, Analysis skills",60000.0,80000.0,London, England,On-site
+"Aalyria Technologies, Inc",3.7,Machine Learning Engineer - Spacetime (UK),30,90000 - 143000  ,"TensorFlow, Elasticsearch, React, Kubernetes, DevOps",90000.0,143000.0,London, England,On-site
+Corsearch,3.8,Principal Data Scientist,30,39000 - 89000  ,"Machine learning, Deep learning, Natural language processing, AI",39000.0,89000.0,London, England,On-site
+Novartis,3.6,Principal Biostatistician,30,36000 - 59000  ,"TensorFlow, Cloud infrastructure, Azure, Adobe Flash, Microsoft Office",36000.0,59000.0,London, England,On-site
+Jojo Maman Bebe,4.0,BI and Data Manager (hybrid working),17,130000 - 142000  ,"Software deployment, R, English, Statistical analysis, Django",130000.0,142000.0,London, England,On-site
+Bell Integration,3.7,AI Business Analyst,14,49000 - 84000  ,"Data modelling, Data mining, Big data, R, SQL",49000.0,84000.0,London, England,On-site
+Nvidia,4.2,"Senior Full Stack Engineer, Deep Learning Algorithms",6,48000 - 90000  ,"Big data, Data structures, R, Project management, C",48000.0,90000.0,,,Remote
+Lexis Nexis,4.3,Director of Data Science,20,44000 - 64000  ,"Product development, Machine learning, Natural language processing, Agile",44000.0,64000.0,Farringdon, England,On-site
+Microsoft,3.8,Machine Learning Research Engineer,21,77000 - 98000  ,"Public health, Data science, Teaching",77000.0,98000.0,Cambridge," East of England, England",On-site
+Hr Wallingford,3.8,Statistician / Senior Statistician,4,50000 - 80000  ,"TensorFlow, Spark, Data analysis skills, Apache Hive, SQL",50000.0,80000.0,Wallingford, England,On-site
+Groupm Nexus Finecast,4.0,Director of Data Analytics,21,68000 - 107000  ,"Statistics, Go, Software deployment, Git, Google Cloud Platform",68000.0,107000.0,London, England,On-site
+Mastercard,4.1,"Vice President, Applied AI",30,37000 - 56000  ,"Supply chain, Google Cloud Platform, AWS, Machine learning, Data science",37000.0,56000.0,London, England,On-site
+Linktree,4.1,"Engineering Manager, Data & Machine Learning",30,50000 - 63000  ,"TensorFlow, AWS, Docker, Machine learning, Natural language processing",50000.0,63000.0,London, England,On-site
+King'S College London,2.7,Professor of Public Health and Health Data Science,24,78000 - 100000  ,"Java, C++, Project management, C, Machine learning",78000.0,100000.0,London, England,On-site
+Jpmorgan Chase & Co,3.0,Applied AI/ML Senior Associate - HR Data & Analytics,30,36000 - 46000  ,"Data mining, R, Python",36000.0,46000.0,London, England,On-site
+Kaluza,4.0,Machine Learning Engineer - Flex,30,28000 - 38000  ,"SAS, R, English, Statistical analysis, Machine learning",28000.0,38000.0,London, England,On-site
+University Of Warwick,4.0,Lead Engineer (Senior Supply Chain Data Scientist),18,47000 - 67000  ,"Rust, Go, Data structures, Logistics, Machine learning",47000.0,67000.0,Coventry, England,On-site
+Mint Selection,3.5,"Machine Learning Engineer: LLM, NLP, GenAI",13,64000 - 95000  ,"Git, English, Google Cloud Platform, SQL, AWS",64000.0,95000.0,London, England,On-site
+Hyperscience,4.1,Machine Learning Engineering Manager,30,63000 - 70000  ,"Business development, AWS, Product management, Deep learning, Data science",63000.0,70000.0,,,Remote
+"Nhs Shropshire, Telford And Wrekin Integrated Care Board",3.9,Senior Strategic Analytics Lead,24,53000 - 89000  ,"Sales, Business analysis, Change management, Machine learning, Data management",53000.0,89000.0,Wellington," Herefordshire, West Midlands, England",On-site
+Gsk,4.2,"Principal Statistician, Research Statistics",16,50000 - 62000  ,"TensorFlow, Azure, Software deployment, Git, Google Cloud Platform",50000.0,62000.0,Stevenage, England,On-site
+Deliveroo,3.9,Machine Learning Engineer - Operational Research,30,32000 - 52000  ,"Git, SQL, AWS, Docker, Machine learning",32000.0,52000.0,London, England,On-site
+Optimove,3.5,Machine Learning Engineer,30,32000 - 49000  ,"Sales, AI, Communication skills",32000.0,49000.0,London, England,On-site
+Aws Emea Sarl (Uk Branch),3.8,Generative AI Specialist SA,30,55000 - 75000  ,"Machine learning, Natural language processing, Data science, Python",55000.0,75000.0,London, England,On-site
+Capco,3.7,Data Analytics - Principal Consultant,30,63000 - 73000  ,"System design, Application development, Machine learning, Natural language processing, Agile",63000.0,73000.0,London, England,On-site
+Snap Analytics,4.2,AI / ML Engineer,20,50000 - 55000  ,"SAS, R, Tableau, SQL, Product management",50000.0,55000.0,Bristol, England,On-site
+Esure Group,4.1,AI Engineer,30,50000 - 70000  ,"Data modelling, Big data, Spark, SQL, AWS",50000.0,70000.0,Reigate, England,On-site
+Capgemini Engineering,3.2,Expert Sales - Intelligent Bioengineering and AI,25,30000 - 65000  ,"Data analysis skills, Customer relationship management, Organisational skills, Leadership, Communication skills",30000.0,65000.0,Abingdon, England,On-site
+Datasource,4.0,Principal Data Scientist,30,43000 - 70000  ,"Power BI, R, Data analysis skills, SQL, Analysis skills",43000.0,70000.0,Bristol, England,On-site
+Jpmorgan Chase & Co,4.1,"Applied AI ML Director (Python, NLP, LLMs) - International Private Bank",29,36000 - 72000  ,"TensorFlow, Kubernetes, Google Cloud Platform, Natural language processing, APIs",36000.0,72000.0,Glasgow, Scotland,On-site
+Roku,4.0,Senior Data Scientist - Search,18,34000 - 84000  ,"Statistical software, Big data, R, Computer skills, Data science",34000.0,84000.0,Cambridge," East of England, England",On-site
+Cognism,4.3,"Team Lead, Data Science",30,90000 - 119000  ,"Azure, Software deployment, Google Cloud Platform, AWS, Presentation skills",90000.0,119000.0,London, England,On-site
+Ey,4.0,"Manager, Data & AI Strategy, Data & Analytics, Belfast",23,68000 - 107000  ,"TensorFlow, OS Kernels, C++, C, Machine learning",68000.0,107000.0,Belfast, Northern Ireland,On-site
+University Of Glasgow,3.9,Analytics Lead,18,65000 - 77000  ,"Statistical analysis, Machine learning, Linux, Data visualisation, Communication skills",65000.0,77000.0,Glasgow, Scotland,On-site
+Veer,4.1,AI/ML Software Engineer,14,60000 - 70000  ,"Machine learning, Mentoring, Software development, Agile, Data science",60000.0,70000.0,London, England,On-site
+Rothamsted Research,3.6,Senior Research Statistician,7,50000 - 90000  ,"TensorFlow, Kubernetes, Data analysis skills, AWS, Docker",50000.0,90000.0,Harpenden, England,On-site
+Epam Systems,3.7,Data Science Consultant,30,67000 - 78000  ,"TensorFlow, Data mining, Data structures, Spark, R",67000.0,78000.0,London, England,On-site
+Instadeep,3.8,"Machine Learning Engineer, Scaling and Performance",13,72000 - 80000  ,"Machine learning, AI",72000.0,80000.0,London, England,On-site
+Ucb,3.9,"Senior Principal Scientist, Research Analytics",30,52000 - 93000  ,"Kanban, Project management, Machine learning, Scrum, Agile",52000.0,93000.0,Slough," Berkshire, South East England, England",On-site
+Jpmorgan Chase & Co,3.7,Applied AI ML Lead - CIB Securities Services,30,92000 - 109000  ,"Statistical analysis, Machine learning, Deep learning, Python",92000.0,109000.0,,United Kingdom,On-site
+Benevolentai,4.1,Senior Principal Cheminformatics Data Scientist,30,70000 - 160000  ,"MATLAB, Business intelligence, SAS, Supply chain, R",70000.0,160000.0,London, England,On-site
+Evi Technologies Limited,3.0,Senior Applied Scientist,30,41000 - 49000  ,"Microsoft Powerpoint, Microsoft Word, Microsoft Excel, R, Microsoft Office",41000.0,49000.0,Cambridge," East of England, England",On-site
+Causalens,4.1,Value Consultant - Causal AI,30,50000  ,"OOP, C++, Machine learning, AI, Communication skills",50000.0,,London, England,On-site
+Hogarth Worldwide,3.9,AI Solutions Consultant,30,52000 - 93000  ,"Go, Salesforce, Google Cloud Platform, SQL, AWS",52000.0,93000.0,London, England,On-site
+Electric Twin Ltd,4.7,ML Engineer,30,52000 - 80000  ,"Statistics, Power BI, R, SQL, Data visualisation",52000.0,80000.0,London, England,On-site
+Amazon Uk Services Ltd.,3.7,"Sr. Data Scientist, EU S/C, Supply Chain Science",30,55000 - 75000  ,"Software development, Data science, AI, Communication skills, Python",55000.0,75000.0,London, England,On-site
+Ekimetrics,3.8,"Manager, Marketing Mix Modelling (MMM) & Data Science",30,31000 - 49000  ,"TensorFlow, Machine learning, Distributed systems, Deep learning, Natural language processing",31000.0,49000.0,London, England,On-site
+Kumo,3.9,Software Engineer - Machine Learning (PyTorch),30,57000 - 80000  ,"TensorFlow, C++, C, Deep learning, Python",57000.0,80000.0,,,Remote
+Trustpilot,4.0,Data Scientist - Go-to-Market (GTM) Applied AI team,30,70000 - 110000  ,"Jira, Power BI, Data structures, Tableau, SQL",70000.0,110000.0,London, England,On-site
+Dunelm,3.8,Senior Analyst - Product Analytics,19,54000 - 68000  ,"Software deployment, SQL, Machine learning, Data science, Communication skills",54000.0,68000.0,Leicester, England,On-site
+Jpmorgan Chase & Co,4.3,"Vice President, AI Engineering Lead - Markets Operations",2,78000 - 128000  ,"Data analysis skills, Statistical analysis, Project management, Machine learning, AI",78000.0,128000.0,,United Kingdom,On-site
+Nebius,4.0,"Staff ML Engineer, Large Language Models",30,56000 - 120000  ,"TensorFlow, System design, Analysis skills, Machine learning, Deep learning",56000.0,120000.0,London, England,On-site
+The University Of Manchester,4.0,Research Associate in Generative Deep Learning for Synthetising Virtual Patient Populations for In-Silico Trials,27,70000 - 94000  ,"Cloud infrastructure, Configuration management, Google Cloud Platform, SQL, Machine learning",70000.0,94000.0,Manchester, England,On-site
+Quantspark,4.0,Analytics Manager,30,55000 - 94000  ,"TensorFlow, Image processing, Unreal Engine, Docker, Machine learning",55000.0,94000.0,London, England,On-site
+Eka Finance,3.6,Machine Learning Engineer,12,60000 - 88000  ,"Data analysis skills, Business development, Maths, Machine learning, IT",60000.0,88000.0,London, England,On-site
+Jpmorgan Chase & Co,3.8,Applied Artificial Intelligence & Machine Learning Lead - Vice President,30,50000 - 60000  ,"Jira, Power BI, Azure, Software deployment, Git",50000.0,60000.0,,United Kingdom,On-site
+Iproov,4.2,Machine Learning Engineer (PAI),5,80000 - 92000  ,"R, Microsoft SQL Server, Mentoring, Data science, Leadership",80000.0,92000.0,London, England,On-site
+Ovo Energy,4.2,Senior Machine Learning Engineer (AI),3,118000 - 120000  ,ATS,118000.0,120000.0,London, England,On-site
+Playstation Global,4.2,Senior Machine Learning Engineer,30,48000 - 91000  ,"TensorFlow, Spark, R, Java, C++",48000.0,91000.0,London, England,On-site
+Deloitte,3.9,"Consultant, Data Science and Business Analyst, AI & Data, Defence & Security",30,70000 - 84000  ,"Machine learning, APIs, Communication skills, Python",70000.0,84000.0,Bristol, England,On-site
+University Of Ulster,2.9,Research Fellow – Applied Researcher for Artificial Intelligence Collaboration Centre (AICC) - 2 posts,17,90000  ,"Cloud computing, Python",90000.0,,Belfast, Northern Ireland,On-site
+Simon-Kucher & Partners,3.7,Senior Manager - Data Science,30,43000 - 70000  ,"TensorFlow, Java, C++, Machine learning, Natural language processing",43000.0,70000.0,London, England,On-site
+Dominos,3.5,Marketing Data Science Manager,30,75000 - 100000  ,"TensorFlow, Cloud infrastructure, Kubernetes, Configuration management, AWS",75000.0,100000.0,Milton Keynes, England,On-site
+Hitachi Solutions Ltd,4.2,Head of AI,30,70000 - 160000  ,"Machine learning, Product management, Organisational skills, AI, Requirements gathering",70000.0,160000.0,London, England,On-site
+Evi Technologies Limited,3.8,"Senior Applied Scientist, AGI - Intelligent Decisions",30,89000 - 116000  ,"TensorFlow, Data analysis skills, Machine learning, Biochemistry, Deep learning",89000.0,116000.0,Cambridge," East of England, England",On-site
+Lendable,4.1,Data Science Manager (US Products),30,70000 - 110000  ,"Elasticsearch, Power BI, TCP, System administration, Business intelligence",70000.0,110000.0,London, England,On-site
+Pythia Sports,3.8,Senior Data Scientist - Cricket,30,44000 - 52000  ,"TensorFlow, Cloud infrastructure, Azure, Data structures, English",44000.0,52000.0,London, England,On-site
+Locomo Ev,3.9,Machine Learning Engineer (Medical),12,43000 - 51000  ,"Data mining, Spark, R, Apache Hive, Java",43000.0,51000.0,,,Remote
+Machine Medicine Technologies,4.2,Machine Learning Engineer,28,45000 - 59000  ,"XML, SAS, Maths, FDA regulations",45000.0,59000.0,London, England,On-site
+Meta,3.7,"Product Manager, Machine Learning",27,130000 - 142000  ,"TensorFlow, Azure, Google Cloud Platform, AWS, Maths",130000.0,142000.0,London, England,On-site
+Gsk,3.8,AI/ML Engineer - Sequence Learning,30,52000 - 93000  ,"CRM software, Power BI, Data modelling, Microsoft Excel, Google Tag Manager",52000.0,93000.0,London, England,On-site
+Northrop Grumman,3.8,Lead Big Data Engineer,10,29000 - 46000  ,"TensorFlow, Image processing, Signal processing, Kubernetes, Git",29000.0,46000.0,London, England,On-site
+Deimos,3.7,Machine Learning Engineer,30,57000 - 94000  ,"SQL, Maths, Portuguese, Python",57000.0,94000.0,Harwell," South East England, England",On-site
+Meta,3.9,Software Engineer (Leadership) - Machine Learning,30,68000 - 91000  ,"Azure, Management, Relational databases, SQL, Maths",68000.0,91000.0,London, England,On-site
+Phastar,5.0,Senior Statistical Programmer I,30,46000 - 54000  ,"Power BI, Tableau, SQL, Data science, Data visualisation",46000.0,54000.0,,,Remote
+Complexio,3.2,Senior AI/Machine Learning Scientist,30,32000 - 56000  ,"R, English, SQL, Data science, Communication skills",32000.0,56000.0,,,Remote
+University Of Birmingham,3.7,BHP Clinician Scientist - Institute of Applied Health Research - 104092 - Clinical,26,40000 - 61000  ,"Machine learning, Natural language processing",40000.0,61000.0,Birmingham, England,On-site
+Cover-More,3.3,Marketing & Performance Analyst,27,43000 - 60000  ,"Sales, Lead generation, Business development, Machine learning, Sales pipeline",43000.0,60000.0,Uxbridge, England,On-site
+Onfido,3.7,Staff Applied Scientist (Computer Vision / Machine Learning),30,70000 - 93000  ,"R, Presentation skills, Machine learning, Python",70000.0,93000.0,,,Remote
+Nando’S Chickenland Limited,4.1,Analytics Lead,30,63000 - 100000  ,"Image processing, SQL, Machine learning, Data science, AI",63000.0,100000.0,London, England,On-site
+Qs Quacquarelli Symonds,4.0,Director of Data Science,30,49000 - 61000  ,"Machine learning, Software development, IT, Communication skills",49000.0,61000.0,London, England,On-site
+Just Eat Takeaway.Com,3.3,Analytics Manager,30,46000 - 65000  ,"TensorFlow, Spark, Java, AWS, C++",46000.0,65000.0,London, England,On-site
+Visa,4.2,Data Science Senior Manager,14,24000 - 28000  ,"Data modelling, Sales, Data structures, Machine learning, AI",24000.0,28000.0,London, England,On-site
+Eka Finance,2.9,NLP Quant Specialists,12,38000 - 41000  ,"Business development, AI",38000.0,41000.0,London, England,On-site
+Hewlett Packard Enterprise,3.9,Industry AI & HPC Business Development Representative,6,70000 - 83000  ,"Cloud infrastructure, Confluence, Data science, AI",70000.0,83000.0,Winnersh, England,On-site
+Comind,3.3,Senior Research Statistician,30,115000 - 160000  ,"Statistical software, SAS, R, Git, SQL",115000.0,160000.0,London, England,On-site
+Tripadvisor,3.7,Senior Machine Learning Scientist (Viator),30,46000 - 56000  ,"R, SQL, Communication skills, Python",46000.0,56000.0,London, England,On-site
+Altos Labs,3.1,Staff Machine Learning Engineer,30,54000 - 75000  ,Teaching,54000.0,75000.0,Cambridge," East of England, England",On-site
+Amazon Development Centre (Scotland) Limited,3.1,"Principal Applied Scientist, Personalization Team",30,49000 - 100000  ,"TensorFlow, Azure, Software deployment, Data structures, Git",49000.0,100000.0,Edinburgh, Scotland,On-site
+Qlik,4.1,Qlik Sense Developer - Sales Performance Analytics,5,24000 - 44000  ,"Big data, Scientific research, Spark, Microservices, Machine learning",24000.0,44000.0,Wokingham, England,On-site
+Deloitte,3.9,"AI Senior Manager, R&D - Life Sciences",27,42000 - 55000  ,"Business intelligence, Procurement, SAP, Supply chain, ERP systems",42000.0,55000.0,London, England,On-site
+Iag Ai,3.8,Solution Lead,13,54000 - 84000  ,"Machine learning, Data science, AI, Leadership, Communication skills",54000.0,84000.0,London, England,On-site
+Allianz Commercial,4.3,"Predictive Modeller - Pricing Analytics, Global Pricing",30,67000 - 90000  ,"Project management, Product management, UX, Software development, IT",67000.0,90000.0,London, England,On-site
+Dunelm,3.9,Senior Analyst - Customer Analytics,30,45000 - 86000  ,"Azure, Google Cloud Platform, AWS, Machine learning, Data management",45000.0,86000.0,Leicester, England,On-site
+University Of Sheffield,3.9,"Lecturer / Senior Lecturer in Data, AI and Society",30,67000 - 90000  ,"R, Data analysis skills, Git, Tableau, SQL",67000.0,90000.0,Sheffield, England,On-site
+Jpmorgan Chase & Co,5.0,"Applied AI/ML Lead - Python, NLP, LLMs",29,55000 - 75000  ,"TensorFlow, Azure, Data mining, Go, Laboratory experience",55000.0,75000.0,Glasgow, Scotland,On-site
+Jpmorgan Chase & Co,4.2,Applied AI ML - Sr. Associate - Machine Learning Engineer,30,50000 - 70000  ,"Data mining, German",50000.0,70000.0,,United Kingdom,On-site
+Astrazeneca,4.1,Analytics and Insights Manager - Global Operations,7,43000 - 60000  ,"Clinical research, SAS, Application development, Leadership",43000.0,60000.0,Macclesfield, England,On-site
+Equifax,4.0,AI Director,5,73000 - 86000  ,"Machine learning, Natural language processing, Data science, Python",73000.0,86000.0,London, England,On-site
+Next15,4.3,Head of AI Labs,11,80000 - 100000  ,"TensorFlow, SQL, OOP, Database management, Docker",80000.0,100000.0,London, England,On-site
+Capgemini Invent,3.9,Senior Consultant - Data & AI Strategy - Data Strategy,5,64000 - 125000  ,"Git, AWS, AI, Python",64000.0,125000.0,London, England,On-site
+Pragmatic,4.0,Senior Data Analysis Manager - Flex IC's,30,80000  ,"C++, Machine learning, Python",80000.0,,Cambridge," East of England, England",On-site
+Pangaea Data,3.7,Natural Language Processing Engineers,30,45000 - 90000  ,"Data mining, Git, Presentation skills, Machine learning, Mentoring",45000.0,90000.0,London, England,On-site
+Lancaster University,4.0,Assistant Professor (Lecturer) in Data Science,29,70000 - 84000  ,"Power BI, SQL, Machine learning, IT, Data science",70000.0,84000.0,Lancaster, England,On-site
+Iqvia,3.7,Senior Statistical Programmer,30,61000 - 73000  ,"Power BI, Waterfall, Kanban, Qualtrics, Project management",61000.0,73000.0,,,Remote
+Datasource,3.8,Lead Data Scientist,30,55000 - 100000  ,"Google Cloud Platform, SQL, Machine learning, Scrum, Business requirements",55000.0,100000.0,Manchester, England,On-site
+Instadeep,5.0,Machine Learning Engineer - Computational Biology,30,41000 - 45000  ,"Kubernetes, Relational databases, DevOps, OOP, AWS",41000.0,45000.0,London, England,On-site
+Insilico Medicine,4.1,Senior ML Engineer – Chemistry42 (Canada),30,60000 - 95000  ,"TensorFlow, Machine learning, Deep learning, Leadership, Communication skills",60000.0,95000.0,,,Remote
+Nexgen Associates,4.3,Machine Learning Engineer - Security Cleared,6,35000 - 45000  ,"Machine learning, Deep learning, Mentoring, Data science",35000.0,45000.0,Bristol, England,On-site
+Insmed Eu Careers,3.9,"Associate Director, Data Science and Machine Learning",30,45000 - 86000  ,"TensorFlow, Kubernetes, Spark, Apache Hive, Java",45000.0,86000.0,Harston, England,On-site
+Ey,5.0,Assurance - Financial Services - Forensics - Forensic Data Analytics - Senior - London,30,32000 - 56000  ,"R, Git, SQL, Telecommunication, Agile",32000.0,56000.0,London, England,On-site
+Gsk,4.0,People Analytics Project Manager,4,45000 - 95000  ,"Performance tuning, Data modelling, Oracle, Relational databases, C#",45000.0,95000.0,London, England,On-site
+Datatonic,3.8,Senior Analytics Engineer (dbt & Looker),30,70000 - 110000  ,"Machine learning, Mentoring, IT, Leadership",70000.0,110000.0,London, England,On-site
+Draftkings,4.0,Lead Data Science Engineer,25,65000 - 85000  ,"TensorFlow, Azure, Kubernetes, Git, Google Cloud Platform",65000.0,85000.0,London, England,On-site
+Lendable,3.5,Senior Machine Learning Researcher,30,33000 - 55000  ,"Machine learning, Project implementation, AI",33000.0,55000.0,London, England,On-site
+Amazon Development Centre (Scotland) Limited,4.1,"Principal Applied Scientist, ADSP: Contextual Targeting",30,43000 - 53000  ,"Image processing, Software deployment, Google Cloud Platform, SQL, Machine learning",43000.0,53000.0,Edinburgh, Scotland,On-site
+Expedia Partner Solutions,2.9,Machine Learning Engineer III,30,42000 - 51000  ,"C#, Java, OOP, C++, Machine learning",42000.0,51000.0,London, England,On-site
+Ghd,3.8,"Senior Advisor, Data Science Management Consultant",30,75000 - 99000  ,"Cloud infrastructure, Confluence, Data science, AI",75000.0,99000.0,London, England,On-site
+Remotestar,3.9,Integration Engineer (Mumbai) (Remote),30,40000 - 66000  ,"Software deployment, AWS, Distributed systems, Cloud computing, IT",40000.0,66000.0,,,Remote
+Spotify,3.7,"Senior Machine Learning Engineering Manager, Personalization",30,72000 - 103000  ,AI,72000.0,103000.0,London, England,On-site
+Advancing Analytics,4.0,Senior AI Consultant,30,36000 - 46000  ,"English, Analysis skills, Machine learning, Product management, Deep learning",36000.0,46000.0,London, England,On-site
+Theaibusiness,4.3,AI Skills Hub Program Lead,4,56000 - 83000  ,"Azure, System architecture, English, AWS, Machine learning",56000.0,83000.0,London, England,On-site
+Tympahealth,3.9,Lead AI Developer,13,60000 - 70000  ,"Analysis skills, AI",60000.0,70000.0,London, England,On-site
+Amazon Development Centre (Scotland) Limited,3.4,"Machine Learning Engineer, Sponsored Display",30,48000 - 87000  ,"Machine learning, Natural language processing, Data science, Python",48000.0,87000.0,London, England,On-site
+Iag Gbs,3.7,Solution Lead,13,58000 - 71000  ,"Analysis skills, Project management, Product management, Agile, Data science",58000.0,71000.0,London, England,On-site
+Aws Emea Sarl (Uk Branch) - F93,3.8,"Deep Learning Architect, Generative AI Innovation Center",30,50000 - 109000  ,"Project management, Communication skills",50000.0,109000.0,London, England,On-site
+Relx,3.9,Responsible AI Strategy & Training Manager,30,75000 - 135000  ,"Java, AWS, C++, Machine learning, Deep learning",75000.0,135000.0,London, England,On-site
+Emotech Ltd,4.0,AI Product Manager,30,90000 - 100000  ,"Cloud infrastructure, Azure, Rust, Kubernetes, Big data",90000.0,100000.0,London, England,On-site
+Yellow Brick Road,4.2,Senior Machine Learning Engineer (UK),10,34000 - 53000  ,"Software deployment, SQL, Machine learning, Natural language processing, Software development",34000.0,53000.0,London, England,On-site
+Fletchers Solicitors,3.4,AI Product Development Manager,27,67000 - 81000  ,"Java, Scala, Natural language processing, Agile, Python",67000.0,81000.0,Manchester, England,On-site
+Datasource,3.0,Senior Data Scientist,30,85000 - 103000  ,"Statistics, Tableau, SQL, Regression analysis, Data visualisation",85000.0,103000.0,Manchester, England,On-site
+Kennedys Law,4.0,AI Lead,30,49000 - 60000  ,"Programme management, Analysis skills, Communication skills",49000.0,60000.0,Manchester, England,On-site
+Tiktok,3.7,"HR Business Partner - Global E-Commerce - Product, Design & Data Science - London",30,59000 - 67000  ,"Data structures, C++, Machine learning, Distributed systems, Natural language processing",59000.0,67000.0,London, England,On-site
+Aws Emea Sarl (Uk Branch),3.0,"Sr. Applied Scientist, AWS Prototyping",30,60000 - 95000  ,"Data modelling, Business intelligence, SQL, Analysis skills, Data visualisation",60000.0,95000.0,London, England,On-site
+Canonical,3.4,AI/ML and MLOps Field Engineer,30,47000 - 67000  ,"Jira, Power BI, Management, Alteryx, Tableau",47000.0,67000.0,Douglas, Scotland,On-site
+Benchsci,3.5,Lead Machine Learning Engineer (Remote),30,49000 - 95000  ,"Power BI, Data analysis skills, Tableau, SQL, Statistical analysis",49000.0,95000.0,London, England,On-site
+Thomson Reuters,3.8,"Senior Applied Scientist, NLP",30,66000 - 71000  ,"Azure, Kubernetes, DevOps, Deep learning, Natural language processing",66000.0,71000.0,London, England,On-site
+Cleo,3.9,Lead Product Analyst - AI Chat,28,70000 - 82000  ,"Azure, Google Cloud Platform, Java, AWS, C++",70000.0,82000.0,London, England,On-site
+Otis,3.9,"Leader, Strategic Workforce Planning",30,45000 - 88000  ,"Azure, Big data, Presentation skills, AI, Communication skills",45000.0,88000.0,London, England,On-site
+Google,3.5,"Machine Learning Compiler Software Engineer, TPU Horizontal Scaling",30,60000 - 97000  ,"Software deployment, Machine learning, Deep learning, Organisational skills, Software development",60000.0,97000.0,London, England,On-site
+Tripadvisor,2.9,Senior Analytics Engineer (Viator),30,85000  ,"TensorFlow, Cloud infrastructure, Machine learning, Terraform, Communication skills",85000.0,,London, England,On-site
+Mufg - United Kingdom (Btmu),3.5,"Vice President, EIA Data Analytics",10,45000 - 90000  ,"TensorFlow, Azure, Kubernetes, Google Cloud Platform, AWS",45000.0,90000.0,London, England,On-site
+Fespa,4.1,Group Marketing Analytics & Insights Manager,10,45000 - 88000  ,"R, Data analysis skills, Machine learning, Predictive analytics, Data science",45000.0,88000.0,Dorking, England,On-site
+Avanade,4.2,Artificial Intelligence Engineer,30,70000  ,"TensorFlow, Machine learning, Mentoring, Natural language processing, Communication skills",70000.0,,London, England,On-site
+Goodnotes,3.7,"Senior Software Engineer - Machine Learning, LLM - London/Remote",30,58000 - 68000  ,"Statistics, C#, Java, OOP, AWS",58000.0,68000.0,London, England,On-site
+Capgemini Invent,4.1,Senior Consultant - Analytics & Artificial Intelligence - Data & AI Architect,7,62000 - 94000  ,"Cloud infrastructure, Google Cloud Platform, OOP, AWS, Machine learning",62000.0,94000.0,London, England,On-site
+Gsk,3.9,"Lead of Machine Learning Engineering, RNA Therapeutics",30,55000 - 84000  ,"TensorFlow, Data mining, Big data, Spark, R",55000.0,84000.0,London, England,On-site
+Jet2.Com And Jet2Holidays,3.7,Machine Learning Engineering Manager,30,56000 - 101000  ,"TensorFlow, R, SQL, Analysis skills, Machine learning",56000.0,101000.0,Leeds, England,On-site
+Weights & Biases,4.1,"Post-Sales Machine Learning Engineer, Customer Success - EMEA (Remote)",30,70000 - 83000  ,"TensorFlow, Azure, Kubernetes, Software deployment, DevOps",70000.0,83000.0,,,Remote
+Novartis,3.7,Associate Director Data Science,30,45000 - 90000  ,"R, Java, Supervising experience, Machine learning, Perl",45000.0,90000.0,London, England,On-site
+Hubspot,2.3,Sr. Machine Learning Engineer II,30,62000 - 100000  ,"Data modelling, Azure, AWS, Machine learning, Distributed systems",62000.0,100000.0,London, England,On-site
+Amazon Digital Uk Limited,4.4,"Machine Learning Engineer, Video Quality Analysis",30,44000 - 52000  ,"Azure, Management, Relational databases, SQL, Maths",44000.0,52000.0,London, England,On-site
+Factset Research Systems,4.3,Machine Learning Engineer OPS - (LLM - Open AI GPT Models),30,31000 - 47000  ,"Machine learning, Google Search Console, AI, Communication skills, Python",31000.0,47000.0,London, England,On-site
+Amazon Development Centre (London) Limited,3.6,"Sr. Applied Scientist LLM/LVM, Contextual Ads",30,45000 - 86000  ,"Data analysis skills, APIs, Data science, Communication skills",45000.0,86000.0,London, England,On-site
+Ey,3.8,"Senior Manager, Data Science, Data & Analytics, Belfast",23,70000 - 160000  ,"Azure, Node.js, CSS, DevOps, C#",70000.0,160000.0,Belfast, Northern Ireland,On-site
+Aimpoint Digital,3.9,"Lead Decision Scientist, Machine Learning Engineer, UK 2024",5,49000 - 100000  ,"SQL, Team management, Driving, Data science, Python",49000.0,100000.0,,,Remote
+King'S College London,4.6,Research Associate in Machine Learning for Genomics,5,50000 - 80000  ,"TensorFlow, Data analysis skills, Git, English, SQL",50000.0,80000.0,London, England,On-site
+Autodesk,2.9,Machine Learning Engineer 3D Geometry/ Multi-Modal,27,33000  ,"TensorFlow, Software deployment, NoSQL, English, MongoDB",33000.0,,London, England,On-site
+Quacquarelli Symonds,2.9,Director of Data Science,30,65000 - 95000  ,"TensorFlow, Elasticsearch, Azure, Data structures, Git",65000.0,95000.0,London, England,On-site
+Webtures,3.7,Senior ML Engineer,12,49000 - 100000  ,"TensorFlow, Machine learning, Deep learning, Mentoring, Scrum",49000.0,100000.0,London, England,On-site
+Swiss Re,4.2,Expert Analytics Engineer,30,51000 - 62000  ,"TensorFlow, Image processing, Signal processing, Kubernetes, Git",51000.0,62000.0,Manchester, England,On-site
+Jll,4.4,Engineering Innovation AI Lead,11,40000 - 42000  ,"Analysis skills, Machine learning, Natural language processing, IT, Data science",40000.0,42000.0,London, England,On-site
+Marshmallow,3.8,Principal Data Scientist - Retention,30,100000 - 111000  ,"Data structures, C++, Machine learning, Distributed systems, Natural language processing",100000.0,111000.0,London, England,On-site
+Insilico Medicine,4.2,Senior/Middle+ ML engineer (UAE),30,75000 - 95000  ,"Statistics, SAS",75000.0,95000.0,,,Remote
+University Of Birmingham,3.9,Assistant Professor (Research and Education) of Environmental Health Data Science - College of Life and Environmental Sciences - 101769 - Grade 8,18,31000 - 40000  ,"Data structures, R, Git, Java, Docker",31000.0,40000.0,Birmingham, England,On-site
+Chemify Ltd,3.5,Senior/Staff ML Scientist – Retrosynthesis,30,51000 - 61000  ,"TensorFlow, Kubernetes, Big data, Spark, English",51000.0,61000.0,Glasgow, Scotland,On-site
+Pwc Uk,4.1,Digital Audit - Senior Associate - Gen AI Pod,30,110000 - 135000  ,"Management, Data management, Informatica, Leadership, Communication skills",110000.0,135000.0,London, England,On-site
+Framestore,4.0,Senior Machine Learning Developer,30,36000 - 44000  ,"Power BI, Azure, Data mining, Big data, Spark",36000.0,44000.0,London, England,On-site
+Entrust Datacard,3.8,Senior Applied Scientist,18,37000 - 44000  ,"SQL, APIs, Python",37000.0,44000.0,,United Kingdom,On-site
+Wisetech Global,3.4,Senior Machine Learning Engineer,30,113000 - 135000  ,"Node.js, Machine learning, AI",113000.0,135000.0,London, England,On-site
+Google,4.2,"Staff Software Engineer, Applied Machine Learning",27,55000 - 75000  ,"TensorFlow, Sourcing, Data structures, Configuration management, Machine learning",55000.0,75000.0,London, England,On-site
+Iqvia,3.3,Principal Statistical Programmer - FSP (Permanent Homebased / Remote),30,61000 - 89000  ,Machine learning,61000.0,89000.0,,,Remote
+Galytix,4.8,Sr. Machine Learning Engineer,30,70000 - 160000  ,"MATLAB, Machine learning, Continuous integration, Deep learning, Software development",70000.0,160000.0,London, England,On-site
+Kpler,3.0,Senior Data Scientist,30,65000 - 85000  ,"Azure, IT, AI, Communication skills",65000.0,85000.0,London, England,On-site
+Ey,4.0,"Senior Manager Data Governance, Data & Analytics, Belfast",10,41000 - 51000  ,"Software deployment, SQL, Machine learning, Data science, Communication skills",41000.0,51000.0,Belfast, Northern Ireland,On-site
+Photon,4.1,Tech Lead (Gen AI),30,100000 - 113000  ,"TensorFlow, Statistics, Big data, Spark, R",100000.0,113000.0,London, England,On-site
+Marshmallow,4.2,"Senior/Lead Pricing Data Scientist, Net pricing Team",30,45000 - 70000  ,"Underwriting, Maths, Project management, Agile, Financial services",45000.0,70000.0,London, England,On-site
+University Of Southampton,3.8,Research Fellow in Mathematical Foundations of AI and Machine Learning,30,33000 - 54000  ,"Machine learning, Natural language processing, Agile, AI",33000.0,54000.0,Southampton, England,On-site
+Multiverse,3.5,"Senior Machine Learning Engineer - UK, Hybrid",30,79000 - 88000  ,"Statistical software, Data analysis skills, Machine learning, Data science, Python",79000.0,88000.0,London, England,On-site
+Eka Finance,5.0,Machine Learning Equity Quant Researcher/ Flexible Location,12,80000 - 110000  ,"TensorFlow, Image processing, Operating systems, Test automation, Git",80000.0,110000.0,London, England,On-site
+Heriot Watt University,3.8,Research Fellow in Scientific Machine Learning,12,44000 - 60000  ,"Data structures, System design, Product development, Machine learning, Natural language processing",44000.0,60000.0,Midlothian,,On-site
+Johnson Matthey,4.5,AI Strategy Lead,30,50000 - 51000  ,Machine learning,50000.0,51000.0,Sonning, England,On-site
+Eka Finance,4.3,Machine Learning Engineer / Remote/ $High,12,50000 - 54000  ,"Kubernetes, Software deployment, Spark, NoSQL, Docker",50000.0,54000.0,London, England,On-site
+Dataspartan Consulting,3.4,MACHINE LEARNING SPECIALIST,30,72000 - 83000  ,"Machine learning, Natural language processing, Data science, Python",72000.0,83000.0,London, England,On-site
+Chubb,4.2,Head of Document AI Ingestion,24,90000 - 110000  ,"TensorFlow, Azure, Kubernetes, AWS, Docker",90000.0,110000.0,London, England,On-site
+Roke Manor Research Limited,3.9,Senior AI | Machine Learning Engineer,30,46000 - 50000  ,"TensorFlow, Image processing, Unreal Engine, Docker, Machine learning",46000.0,50000.0,Gloucester, England,On-site
+Experian,3.7,Director of Analytics Consulting - Credit Risk,30,50000 - 80000  ,"Machine learning, AI, Leadership, Communication skills",50000.0,80000.0,London, England,On-site
+Qureight,5.0,Senior Machine Learning Engineer,30,50000 - 85000  ,"TensorFlow, Software deployment, AWS, Docker, Machine learning",50000.0,85000.0,Cambridge," East of England, England",On-site
+Linktree,3.9,"Backend Engineer, Data & Machine Learning",30,55000 - 74000  ,"French, Sales, R, Lead generation, English",55000.0,74000.0,London, England,On-site
+Fionics,4.1,Deep Learning Researcher (PhD) - HFT (Amsterdam),30,138000 - 150000  ,"Azure, Go, Google Cloud Platform, Java, AWS",138000.0,150000.0,London, England,On-site
+Logicmonitor,4.0,Data ML Engineer,21,26000 - 58000  ,"TensorFlow, Operating systems, Test automation, Git, Test-driven development",26000.0,58000.0,London, England,On-site
+Datasource,4.1,Data Science Lead,30,55000 - 85000  ,"TensorFlow, Google Cloud Platform, OOP, AWS, Analysis skills",55000.0,85000.0,Manchester, England,On-site
+Polaron,5.0,Machine Learning Engineer,30,38000 - 47000  ,"TensorFlow, Software deployment, C++, Maths, Machine learning",38000.0,47000.0,London, England,On-site
+Playstation Global,4.0,Machine Learning Engineer,30,63000 - 73000  ,"English, Biochemistry, Deep learning, AI, Communication skills",63000.0,73000.0,London, England,On-site
+Capgemini Invent,5.0,AI Regulation & Governance Senior/Managing Consultant,30,45000 - 59000  ,"TensorFlow, Azure, Relational databases, C#, Spark",45000.0,59000.0,London, England,On-site
+Vitol,4.3,Machine Learning Engineer,30,36000 - 44000  ,"Power BI, SAFe, React, Kanban, R",36000.0,44000.0,London, England,On-site
+Bloomberg,3.1,"Enterprise Data - Sales Specialist - Research, ESG & Data Science Products, Specialist Sales - Financial Solutions",13,68000 - 120000  ,"Data modelling, Software deployment, MongoDB, Microservices, AWS",68000.0,120000.0,London, England,On-site
+Spotify,4.1,"Senior Machine Learning Infrastructure Engineer, Music",4,33000 - 42000  ,"Azure, Tableau, SQL, Analysis skills, Swedish",33000.0,42000.0,London, England,On-site
+Qureight Ltd,3.4,Senior Machine Learning Scientist/Engineer,13,41000 - 64000  ,"Oracle, Cloud architecture, CSS, DevOps, PaaS",41000.0,64000.0,London, England,On-site
+Causaly,3.5,Machine Learning Engineer,30,70000 - 110000  ,"Data science, Account management, Communication skills",70000.0,110000.0,London, England,On-site
+Gsk,3.8,Senior AI/ML Engineer - Computer Vision,30,24000 - 58000  ,"TensorFlow, Cloud infrastructure, Software deployment, C#, SQL",24000.0,58000.0,London, England,On-site
+Instadeep,3.7,"Applied Research Scientist, Explainable Deep Learning in BioAI",30,49920.0,"TensorFlow, Software deployment, NoSQL, English, MongoDB",49920.0,,London, England,On-site
+"Cyclotron, Inc.",4.1,Azure AI Solutions Architect,30,62000 - 85000  ,"Machine learning, Natural language processing, Data science, Python",62000.0,85000.0,London, England,On-site
+Decision Analysis Services Ltd,3.7,Senior Consultant - Data Science,26,nan,"TensorFlow, Elasticsearch, Spark, R, Java",,,Bristol, England,On-site
+Aerocloud Systems,3.0,Machine Learning Engineer,30,nan,"TensorFlow, Azure, Cloud architecture, Kubernetes, Software deployment",,,Stockport, England,On-site
+Freetrade,3.7,Senior Analytics Engineer,30,nan,"Sourcing, R, Microsoft Office, Statistical analysis, Business development",,,London, England,On-site
+Oracle,4.2,CSS Lead Cloud Architect Artificial Intelligence,30,nan,"Microsoft Powerpoint, Microsoft Word, Microsoft Excel, Data analysis skills, Google Cloud Platform",,,London, England,On-site
+Argus Media,3.8,Senior Client Engagement Manager – Data Science,30,nan,"Machine learning, Data science",,,London, England,On-site
+Oxford Medical Simulation,4.3,Senior Machine Learning Engineer (NLP),30,nan,"Kubernetes, SQL, AWS, Docker, Machine learning",,,London, England,On-site
+Chemify Ltd,4.5,Senior/Staff ML Scientist – Synthreader,30,nan,"TensorFlow, Azure, Kubernetes, Spark, English",,,Glasgow, Scotland,On-site
+Datasource,3.0,Machine Learning Consultant,30,nan,"TensorFlow, Kubernetes, Spark, Google Cloud Platform, AWS",,,Cheltenham, England,On-site
+Amazon Development Centre (Scotland) Limited,3.9,"Senior Applied Scientist, Amazon Ads",30,nan,"Supervising experience, Accounting, Communication skills",,,London, England,On-site
+Faculty,3.0,Senior Machine Learning Engineer,30,nan,"Machine learning, Deep learning, Natural language processing, AI",,,London, England,On-site
+Lane Clark & Peacock,3.6,Health Analytics - Health Economist Consultant/Senior Consultant,30,nan,"Tableau, SQL, Product development, Team management, Product management",,,London, England,On-site
+Mattel,3.3,Digital and Social Analytics Manager,30,nan,"Microsoft Powerpoint, Microsoft Word, Microsoft Excel, R, Microsoft Office",,,Slough," Berkshire, South East England, England",On-site
+University College London,2.9,Research Fellow in causal inference and machine learning,28,nan,"Big data, Analysis skills, Machine learning, Product management, Cloud computing",,,London, England,On-site
+Cleo,3.9,Senior Machine Learning Engineer - Credit Risk,24,nan,"Git, Machine learning, Linux, AI, Python",,,London, England,On-site
+Pandora Jewelry,4.2,Data Science Manager,10,nan,"Java, C++, Machine learning, Natural language processing, Predictive analytics",,,London, England,On-site
+Benevolentai,4.1,Advanced Machine Learning Engineer,26,nan,"TensorFlow, Big data, Spark, Java, Analysis skills",,,London, England,On-site
+Heriot Watt University,3.9,"Research Associate in Deep Learning for Computational Imaging in Astronomy, and Beyond",19,nan,"NoSQL, Microservices, SQL, APIs, Python",,,Edinburgh, Scotland,On-site
+Lexisnexis,4.0,Director of Data Science,20,nan,"TensorFlow, Azure, Cloud architecture, Internet of things, Google Cloud Platform",,,Farringdon, England,On-site
+Charlotte Tilbury,4.4,Digital Analytics Lead,30,nan,"Kubernetes, Google Cloud Platform, SQL, Machine learning, Team management",,,London, England,On-site
+Ekimetrics,3.9,"Senior Consultant, Marketing Mix Modelling (MMM) & Data Science",30,nan,"Cassandra, Big data, Google Cloud Platform, MongoDB, AWS",,,London, England,On-site
+C3 Ai,4.1,AI Solution Manager/Senior AI Solution Manager,2,nan,"TensorFlow, Azure, Kubernetes, Git, Google Cloud Platform",,,London, England,On-site
+Mind Foundry,2.9,Senior Machine Learning Engineer - Defence and Security,24,nan,"Google Cloud Platform, SQL, Machine learning, Scrum, Business requirements",,,Oxford, England,On-site
+Eka Finance,3.8,Research Led Start Up Recruiting Machine Learning Researcher,12,nan,"TensorFlow, Statistical analysis, Machine learning, Deep learning, Mentoring",,,London, England,On-site
+Flow Traders,3.0,Machine Learning Engineering Team Lead - London Office,30,nan,"Data mining, Teaching",,,London, England,On-site
+Propel Together,3.7,Senior Python Engineer – AI Unicorn – London Scale Up,30,nan,"Kubernetes, iOS, R, Git, SQL",,,London, England,On-site
+Capgemini Invent,3.1,Senior Manager IoT Analytics,5,nan,"Machine learning, Natural language processing",,,London, England,On-site
+Kingfisher,4.1,Senior Machine Learning Engineer,30,nan,"TensorFlow, Kubernetes, Software deployment, Data structures, Spark",,,London, England,On-site
+Noon Academy,4.1,Principal Machine Learning Engineer,30,nan,"TensorFlow, React, Kubernetes, Git, AWS",,,London, England,On-site
+Advancing Analytics,4.2,AI Consultant,30,nan,"TensorFlow, Machine learning, Agile, SaaS, AI",,,London, England,On-site
+Datatonic,4.1,Analytics Engineer (dbt & Looker),30,nan,"Microsoft Powerpoint, Microsoft Excel, Sales, Analysis skills, IT",,,London, England,On-site
+Chattermill,5.0,Senior Deep Learning Engineer,30,nan,"English, Machine learning, Deep learning, Web services, Unit testing",,,London, England,On-site
+University Of Sheffield,4.1,Lecturer / Senior Lecturer in Data Science & AI,30,nan,"Test-driven development, English, AWS, Machine learning, Terraform",,,Sheffield, England,On-site
+Tripledot Studios,3.8,Machine Learning Engineer,30,nan,"TensorFlow, Rust, Go, Kubernetes, English",,,London, England,On-site
+University College London,3.5,Lecturer/Associate Professor in Natural Language Processing,14,nan,"Google Cloud Platform, AWS, Machine learning, Deep learning, Communication skills",,,London, England,On-site
+Tripadvisor,3.6,"Senior Machine Learning Engineer - GenAI (NLP, LLM)",30,nan,"TensorFlow, Statistics, Spark, Maintenance, Machine learning",,,London, England,On-site
+Onfido,4.0,Senior Machine Learning Engineer,30,nan,"TensorFlow, Azure, AWS, C++, Maths",,,,,Remote
+Cherry Ventures,3.6,Founding Ai Engineer - Cybersecurity Startup (EU/UK),30,nan,Machine learning,,,London, England,On-site
+Argus Media,3.8,Fertilizers Manager (Analytics & Consulting),30,nan,"Management, WordPress, Lead generation, SQL, Analysis skills",,,London, England,On-site
+Nebius,4.0,Lead machine learning engineer (Model Architectures &...,30,nan,"Azure, DevOps, Spark, Docker, Machine learning",,,London, England,On-site
+Prima,3.9,Senior Machine Learning Engineer,30,nan,"Azure, DevOps, Machine learning, PostgreSQL, Terraform",,,London, England,On-site
+"Red Hat, Inc.",4.1,Senior MLOps Engineer - Responsible AI,30,nan,"TensorFlow, SQL, Natural language processing, Data science, AI",,,,,Remote
+Revalue Nature,4.6,Senior Machine Learning Engineer,18,nan,"Sales, Business development, Project management, Product development, Machine learning",,,London, England,On-site
+Ripjar,3.7,Machine Learning Engineer,30,nan,"TensorFlow, R, SQL, Analysis skills, Machine learning",,,London, England,On-site
+Slamcore,3.7,Senior/Lead Machine Learning Engineer,30,nan,"Power BI, Data mining, R, Tableau, SQL",,,London, England,On-site
+Speechmatics,4.2,Machine Learning Engineer,30,nan,"Azure, Software deployment, Maths, Cloud computing, Data science",,,London, England,On-site
+Canonical,3.3,Senior Manager for Marketing Analytics,17,nan,"Military, AWS, Machine learning, Software development, IT",,,Douglas, Scotland,On-site
+Pei Group,3.9,Principle ML Engineer,30,nan,"Machine learning, Deep learning",,,London, England,On-site
+Multiverse,3.8,Senior Machine Learning Platform Engineer,21,nan,"Data structures, C++, Maths, C, Machine learning",,,London, England,On-site
+Lgbt Great Careers,3.8,PIMCO - Artificial Intelligence,30,nan,"TensorFlow, MATLAB, Data analysis skills, Presentation skills, C",,,London, England,On-site
+Sand Tech Holdings Limited,3.4,AI Solutions Director for Utilities,30,nan,"Kubernetes, DevOps, Git, AWS, Docker",,,London, England,On-site
+Ey,4.0,"Senior Consultant, Data Science, Data & Analytics, Belfast",23,nan,"Data structures, System architecture, C++, Machine learning, Distributed systems",,,Belfast, Northern Ireland,On-site
+Dentsu,3.7,Optimisation Insights Manager,30,nan,"Spark, Test-driven development, AWS, Analysis skills, Machine learning",,,Manchester, England,On-site
+Epam Systems,4.0,Senior Data Science Consultant – Econometrics specialist,30,nan,"C++, Machine learning, Python",,,Manchester, England,On-site
+Aws Emea Sarl (Uk Branch),4.0,"Sr. Specialist SA - AI/ML, Public Sector, UK PS Specialist SA",30,nan,"Kanban, C#, Java, Project management, Scrum",,,London, England,On-site
+Eka Finance,3.8,Quant Trading Fund Hiring Deep Learning Researcher / Global,12,nan,"Big data, Natural language processing, Python",,,London, England,On-site
+Sambanova Systems,4.5,"Senior Software Engineer, Machine Learning",30,nan,Pegasystems,,,London, England,On-site
+University Of Exeter,3.5,Postdoctoral Research Associate in Multimodal AI,12,nan,"Kubernetes, Google Cloud Platform, Statistical analysis, Machine learning, Software development",,,Exeter, England,On-site
+Youlend,3.9,Machine Learning Ops Engineer,12,nan,"Machine learning, Natural language processing, Data science, Python",,,London, England,On-site
+Google,3.7,"Staff Software Engineer, Machine learning Performance",28,nan,"Software deployment, Data science, AI, Leadership",,,London, England,On-site
+Spyrosoft,3.5,Senior Software Engineer – Machine Learning (SAGEMAKER – Data Ingest) – FTC (Contract inside IR35 considered) [UK],30,nan,"Natural language processing, Python",,,London, England,On-site
+Eka Finance,4.1,Machine Learning Signal Construction Quant,12,nan,"Photography, Image processing, iOS development, Objective-C, OOP",,,London, England,On-site
+Deloitte,3.6,"Manager, Insurance, AI Delivery lead, Consulting",30,nan,"Microsoft Powerpoint, Microsoft Excel, Analysis skills, IT, Data science",,,London, England,On-site
+Eka Finance,,PHD NLP Quant Specialists,12,nan,"TensorFlow, Big data, Analysis skills, Maths, Machine learning",,,London, England,On-site
+Merkle Uk,,Advanced Analytics Growth Director,30,nan,"TensorFlow, R, C++, C, Machine learning",,,London, England,On-site
+Bumble Inc.,,Senior Machine Learning Engineer - Trust & Safety,30,nan,"Statistics, SAS, Analysis skills, Communication skills, Negotiation",,,London, England,On-site
+Datasource,,Principal Data Science Consultant,30,nan,"Elasticsearch, Machine learning, Deep learning, Mentoring, Solr",,,Manchester, England,On-site
+Deloitte,,"Director, AI Labs, Assurance, Audit & Assurance",30,nan,"Machine learning, Natural language processing, Data science, Python",,,London, England,On-site
+University College London,,Senior Software Developer : CogStack Electronic Health Record (EHR) text analytics and Natural Language Processing (NLP) platform,13,nan,"R, Maths, Machine learning, Financial services, Data science",,,London, England,On-site
+Apple,,SWE- Camera Software - Sr. Machine Learning Research Engineer,23,nan,"C++, Machine learning, Deep learning, Natural language processing",,,Cambridge," East of England, England",On-site
+Argus Media,,Senior Analyst – Battery Material Analytics,30,nan,"TensorFlow, MATLAB, R, Java, AWS",,,London, England,On-site
+Jpmorgan Chase & Co,,NLP / LLM Scientist - Applied AI ML Senior Associate - Machine Learning Centre of Excellence,30,nan,"SQL, Machine learning, Natural language processing, Software development, Agile",,,,United Kingdom,On-site
+Durham University,,Postdoctoral Research Associate in Machine Learning,11,nan,"SAS, Data structures, R, Communication skills, Python",,,County Durham,,On-site
+Iqvia,,Senior Statistical Programmer - Fully homebased/remote,30,nan,"Machine learning, Team management, Natural language processing, Data science, AI",,,,,Remote
+Bloomberg,,Machine Learning Engineering Team Lead - Information Retrieval - Artificial Intelligence Group,13,nan,"TensorFlow, Azure, Cloud architecture, Kubernetes, Software deployment",,,London, England,On-site
+Datasource,,Senior Data Science Consultant,30,nan,"TensorFlow, TCP, Rust, Go, Fortran",,,Manchester, England,On-site
+Fitch Ratings,,Associate Director of AI Prototyping - Manchester,30,nan,"Node.js, Software deployment, NoSQL, English, MongoDB",,,Manchester, England,On-site
+Eka Finance,,Systematic Machine Learning Quant Researcher,12,nan,"TensorFlow, Azure, R, Google Cloud Platform, Java",,,London, England,On-site
+Aws Emea Sarl (Uk Branch),,"Senior Machine Learning Engineer, AWS Generative AI Innovation Center",30,nan,"Product management, Data science, Cybersecurity, AI",,,London, England,On-site
+Benchsci,,Senior Machine Learning Engineer (Remote),30,nan,"Google Suite, Power BI, Oracle, Kanban, R",,,London, England,On-site
+Johnson & Johnson,,Senior Statistical Programmer,30,nan,"TensorFlow, Azure, Google Cloud Platform, AWS, Machine learning",,,High Wycombe, England,On-site
+Epam Systems,,Western Europe Practice Head - Data Science (Machine Learning/Artificial Intelligence (ML/AI),30,nan,"TensorFlow, Azure, Cloud architecture, Software deployment, NoSQL",,,London, England,On-site
+Faculty,,Machine Learning Engineer,30,nan,"TensorFlow, Image processing, Cloud infrastructure, Azure, Cloud architecture",,,London, England,On-site
+Hewlett Packard Enterprise,,Research Engineer - System Architecture in support of Isambard AI,19,nan,"Big data, Data science, AI, Leadership, Communication skills",,,Bristol, England,On-site
+Mimica Automation,,Senior ML Engineer (AI-Powered Platform) - REMOTE UK/Europe/Americas,30,nan,AI,,,London, England,On-site
+Epam Systems,,"Director/Snr Director, Data Science Consulting - Machine Learning/Artificial Intelligence (ML/AI)",30,nan,"Sales, Business development, AI, Marketing",,,London, England,On-site
+Rapid7,,"Lead Product Manager, Artificial Intelligence",24,nan,"Azure, Software deployment, AWS, Machine learning, Data science",,,Belfast, Northern Ireland,On-site
+Ovo Energy,,Growth Analytics Manager - 12 month FTC,26,nan,"TensorFlow, Machine learning, Deep learning, Computer networking, IT",,,Bristol, England,On-site
+Lloyds Banking Group,,Senior Machine Learning Engineer,18,nan,"Azure, Go, Node.js, Kubernetes, Software deployment",,,London, England,On-site
+Factset Research Systems,,"Machine Learning Engineer - (Python, NLP, AWS, API, Docker) - Hybrid",25,nan,"Business analysis, Change management, Machine learning, Data management, Direct sales",,,London, England,On-site
+Roku,,Senior Applied Machine Learning Engineer,9,nan,"Jira, HP ALM, Azure, LoadRunner, Test automation",,,Cambridge," East of England, England",On-site
+Choreograph,,"VP, Product Manager (Audience AI & Performance AI)",6,nan,"Management, iOS, English, Maths, Machine learning",,,London, England,On-site
+Elsevier,,Responsible AI Strategy & Training Manager,30,nan,"Kanban, C#, Java, Project management, Scrum",,,London, England,On-site
+Deloitte,,"AI Senior Manager, Commercial - Life Sciences",27,nan,"Power BI, R, Apache Hive, Tableau, SQL",,,London, England,On-site
+Epam Systems,,Generative AI Solution Architect (Agentic Systems),30,nan,"Azure, SAS, Supply chain, R, Business analysis",,,London, England,On-site
+Ttp,,Machine Learning Engineer Consultant - Experienced,30,nan,"Azure, Kubernetes, Data structures, Spark, Google Cloud Platform",,,Cambridge," East of England, England",On-site
+Sambanova Systems,,"Senior Software Engineer, Machine Learning Infra",30,nan,"Power BI, Microsoft Outlook, R, SQL, IT",,,London, England,On-site
+Capco,,Management Consultant: Data Analytics Lead – Managing Principal (Senior Manager),30,nan,"TensorFlow, OS Kernels, C++, C, Machine learning",,,London, England,On-site
+Arch Capital Group Ltd.,,"Machine Learning QA Manager, Strategic Analytics Services",30,nan,"TensorFlow, Azure, Cloud architecture, Big data, Spark",,,London, England,On-site
+Unity Technologies,,"Director, Product Management AI/ML",30,nan,"TensorFlow, Cloud infrastructure, Cloud architecture, Big data, Software deployment",,,London, England,On-site
+Deloitte,,"AI Delivery Lead, Senior Manager - Insurance",30,nan,"R, Apache Hive, Data science, Leadership, Python",,,London, England,On-site
+Tiger Analytics,,Manager / Sr. Manager - Analytics Consulting (Retail/ FMCG),30,nan,"Spark, Test-driven development, AWS, Analysis skills, Machine learning",,,London, England,On-site
+Tiger Analytics,,Manager/ Sr. Manager - Supply Chain Analytics,30,nan,"Analysis skills, Product development, Machine learning, Continuous improvement, Product management",,,London, England,On-site
+Sentinelone,,Staff AI Platform Engineer - new PurpleAI product,18,nan,"TensorFlow, Azure, Kubernetes, AWS, Presentation skills",,,London, England,On-site
+Liberty Specialty Markets,,"Senior Analyst/Actuary – LMRe Portfolio, Pricing & Analytics",24,nan,"TensorFlow, Data mining, Big data, Spark, R",,,London, England,On-site
+Instadeep,,Senior Machine Learning Engineer - Scaling and Performance,13,nan,"Jira, Kanban, Git, English, Machine learning",,,London, England,On-site
+Factset Research Systems,,"AI/ML Engineer - Python, Deep Learning: (Tensorflow, Keras, PyTorch), Apache Spark, NLP/Chatbot, & Cloud: (AWS, Azure))",30,nan,"Azure, Kubernetes, Git, C++, Machine learning",,,London, England,On-site
+Factset Research Systems,,"Software Engineer - (AWS, Python, ML, NLP, Docker, API, LLM)",30,nan,"Analysis skills, Deep learning, Communication skills",,,London, England,On-site
+Tiger Analytics,,Director/Sr. Director - Analytics Consulting,30,nan,,,,London, England,On-site
+Spyrosoft,,Senior Software Engineer – Machine Learning (Platform) – FTC (Contract inside IR35 considered) [UK],30,nan,,,,London, England,On-site
+Sidetrade,,Senior Product Manager - AI & Analytics,30,nan,,,,Birmingham, England,On-site
+Deloitte,,"Manager, AI Architect, Strategy, Governance & Architecture, SAMA, Consulting",30,nan,,,,London, England,On-site
+Amazon Development Centre (London) Limited,,"Sr. Applied Scientist AGI, Contextual Ads",30,nan,,,,London, England,On-site
+Sennder,,(Senior) Artificial Intelligence Engineer,30,nan,,,,London, England,On-site
+Mott Macdonald,,Senior Software Engineer / Machine Learning Engineer,30,nan,,,,London, England,On-site
+Illumina,,Senior Deep Learning / AI Engineer,23,nan,,,,Cambridge," East of England, England",On-site
